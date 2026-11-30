@@ -6,7 +6,7 @@
    >>> SIR ĐIỀN Ở ĐÂY (để trống thì nút Zalo/Email tự ẩn) <<<
    zalo: số điện thoại dùng Zalo, chỉ chữ số, ví dụ "0912345678"
    email: địa chỉ email công việc                                            */
-var LIEN_HE = { zalo: "", email: "" };
+var LIEN_HE = { zalo: "0995556855", email: "" };
 
 /* Kịch bản trợ lý. Sửa câu chữ hoặc thêm lựa chọn ngay trong bảng này.
    goi: "hd" = Hướng dẫn 1–1, "tdh" = Phần mềm nhỏ, "pm" = Hệ thống trọn gói, "tv" = cần trao đổi trực tiếp */
