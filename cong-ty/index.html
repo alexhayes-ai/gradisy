@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Hồ sơ công ty · Gradisy</title>
-<meta name="description" content="Hồ sơ Gradisy: dịch vụ AI cho doanh nghiệp vừa và nhỏ, và cho cá nhân. Tư vấn miễn phí, hướng dẫn 1–1, phần mềm nhỏ, hệ thống trọn gói, đã gồm bảo hành và duy trì.">
+<meta name="description" content="Gradisy: hệ thống và giải pháp tuỳ chỉnh cho các tác nhân AI (AI agent) của doanh nghiệp vừa và nhỏ. Tư vấn miễn phí, báo giá trọn gói, đã gồm bảo hành và duy trì.">
 <!-- 25/11: giữ nguyên thiết kế này, chỉ gắn thêm trợ lý tư vấn (chung.js) + nút Zalo, đổi 1–1 thành Tư vấn,
      bỏ phần học công khai. Bản 3 trang thử (Sir không chọn): ../../ho-so-cong-ty/ban-luu/thiet-ke-3-trang-25-11/
      Đăng lên mạng 18/11/2026. 19/11: phần dưới ảnh bìa dựng lại theo cấu trúc
@@ -464,6 +464,12 @@ footer a:hover{color:var(--accent)}
 .khen .o.mau:nth-child(3n+2) p{color:#555}
 @media (prefers-reduced-motion:reduce){.khen{overflow-x:auto}.khen-ray{animation:none}}
 
+/* dải chữ chạy ngang (kiểu dải logo của agento-ai): hiệu quả, tiết kiệm, tối ưu... */
+.chay-ngang{overflow:hidden;padding:18px 0;border-top:1px solid #1e1e1e;border-bottom:1px solid #1e1e1e;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.chay-ray{display:flex;gap:clamp(40px,6vw,88px);width:max-content;margin:0;padding:0;list-style:none;animation:khen-chay 40s linear infinite}
+.chay-ray li{font-size:clamp(22px,2.6vw,34px);font-weight:700;letter-spacing:-.02em;color:#cfcfcf;white-space:nowrap;display:flex;align-items:center;gap:clamp(40px,6vw,88px)}
+.chay-ray li::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none}
+@media (prefers-reduced-motion:reduce){.chay-ngang{overflow-x:auto}.chay-ray{animation:none}}
 /* lời kêu gọi cuối trang (kiểu n8n): khung nền chấm + 1 nút chính + ảnh thật */
 .cuoi{display:grid;gap:24px;align-items:stretch}
 .cuoi-trai{display:flex;flex-direction:column;justify-content:center;padding:clamp(28px,5vw,64px);border:1px solid #232323;border-top:4px solid var(--accent);
@@ -537,13 +543,13 @@ footer a:hover{color:var(--accent)}
 <!-- Nền hạt 3D: mặt sóng chấm cam vẽ bằng canvas (mã ở cuối trang, không dùng thư viện). -->
 <canvas class="waves" data-alpha="1" aria-hidden="true"></canvas>
 <header class="head">
-  <h1><span class="sr">Gradisy: </span><span class="l1">Vận hành hiệu quả hơn,</span> <span class="l2">đội ngũ vững&nbsp;vàng hơn cùng&nbsp;AI.</span></h1>
+  <h1><span class="sr">Gradisy: </span><span class="l1">Tự động hoá việc của bạn</span> <span class="l2">bằng tác nhân&nbsp;AI làm&nbsp;riêng.</span></h1>
   <div class="side">
     <span class="bar" aria-hidden="true"></span>
-    <p class="sub">Gradisy làm công cụ AI cho đúng việc của doanh nghiệp bạn. Mở từng bước, xem nó làm gì, và giải thích được cho cả đội.</p>
+    <p class="sub">Gradisy dựng hệ thống và giải pháp tuỳ chỉnh cho các tác nhân AI, chạy đúng việc của doanh nghiệp bạn. Mở từng bước, xem nó làm gì, và giải thích được cho cả đội.</p>
     <div class="hero-cta">
       <a class="btn main" href="#mot-mot" data-tu-van>Tư vấn miễn phí</a>
-      <a class="btn" href="#san-pham">Xem dịch vụ</a>
+      <a class="btn" href="#san-pham">Xem giải pháp</a>
     </div>
   </div>
 </header>
@@ -591,13 +597,13 @@ footer a:hover{color:var(--accent)}
     <div>
       <span class="bar" aria-hidden="true"></span>
       <h2>Giới thiệu</h2>
-      <p class="lead">Gradisy là công ty cung cấp dịch vụ AI cho doanh nghiệp vừa và nhỏ, và cho cá nhân. Mỗi công ty có một cách làm riêng: biểu mẫu riêng, file riêng, quy trình riêng. Vì vậy chúng tôi không bán giải pháp đóng sẵn.</p>
-      <p class="lead">Chúng tôi xem việc thật của bạn, chọn việc lặp lại tốn nhiều giờ nhất, rồi làm công cụ AI chạy đúng việc đó trên chính file của bạn.</p>
+      <p class="lead">Gradisy dựng hệ thống và giải pháp tuỳ chỉnh cho các tác nhân AI (AI agent) của doanh nghiệp vừa và nhỏ. Mỗi công ty có một cách làm riêng: biểu mẫu riêng, file riêng, quy trình riêng. Vì vậy chúng tôi không bán giải pháp đóng sẵn.</p>
+      <p class="lead">Chúng tôi xem việc thật của bạn, chọn việc lặp lại tốn nhiều giờ nhất, rồi làm tác nhân AI chạy đúng việc đó trên chính file của bạn.</p>
       <p class="lead">Gradisy bắt đầu từ tháng 11/2026.</p>
     </div>
     <ul class="xlist">
       <li><a href="#mot-mot" data-tu-van>Tư vấn miễn phí<span class="chev" aria-hidden="true">›</span></a></li>
-      <li><a href="#san-pham">Dịch vụ<span class="chev" aria-hidden="true">›</span></a></li>
+      <li><a href="#san-pham">Giải pháp<span class="chev" aria-hidden="true">›</span></a></li>
       <li><a href="#doi-ngu">Đội ngũ<span class="chev" aria-hidden="true">›</span></a></li>
     </ul>
   </div>
@@ -618,26 +624,17 @@ footer a:hover{color:var(--accent)}
 </section>
 
 <!-- 4. Sản phẩm và dịch vụ -->
-<section class="part" id="san-pham" data-toc="Dịch vụ">
+<section class="part" id="san-pham" data-toc="Giải pháp">
   <div class="wrap">
-    <h2>Dịch vụ</h2>
-    <div class="grid g3" id="dsDichVu"></div>
-    <div class="sosanh-wrap" role="region" aria-label="So sánh 3 dịch vụ" tabindex="0">
-      <table class="sosanh">
-        <thead><tr><th scope="col"><span class="sr">Tiêu chí</span></th><th scope="col">Hướng dẫn 1–1</th><th scope="col">Phần mềm nhỏ</th><th scope="col">Hệ thống trọn gói</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Ai làm</th><td>Bạn, có người kèm</td><td>Chúng tôi</td><td>Chúng tôi</td></tr>
-          <tr><th scope="row">Làm gì</th><td>Việc lặp lại của bạn</td><td>Một công cụ</td><td>Nhiều công cụ nối nhau</td></tr>
-          <tr><th scope="row">Bạn được</th><td>Hiểu và tự dùng AI</td><td>Công cụ dùng ngay</td><td>Hệ thống cho cả đội</td></tr>
-        </tbody>
-      </table>
-    </div>
+    <h2>Hệ thống tác nhân AI làm riêng cho bạn</h2>
+    <p class="lead">Không có gói đóng sẵn. Chúng tôi dựng từ việc thật của bạn: một tác nhân AI cho một việc, hoặc nhiều tác nhân nối vào nhau cho cả đội.</p>
+    <div class="grid" id="dsDichVu" style="max-width:560px"></div>
 
     <div class="deal" id="mot-mot">
       <div>
         <span class="bar" aria-hidden="true"></span>
         <h3 class="big">Chưa biết chọn gì? Tư vấn miễn phí</h3>
-        <p class="lead">Trả lời 5 câu trong khoảng 1 phút. Trợ lý gợi ý dịch vụ hợp với bạn, rồi chúng tôi liên hệ lại để báo giá.</p>
+        <p class="lead">Trả lời 5 câu trong khoảng 1 phút. Trợ lý gợi ý giải pháp hợp với bạn, rồi chúng tôi liên hệ lại để báo giá.</p>
         <div class="hero-cta" style="margin:0 0 8px"><a class="btn main" href="#mot-mot" data-tu-van>Bắt đầu tư vấn</a></div>
       </div>
       <div class="grid g3">
@@ -646,7 +643,7 @@ footer a:hover{color:var(--accent)}
           <ol>
             <li><b>Nghe việc của bạn (miễn phí):</b> chúng tôi chỉ ra phần nào AI làm được, phần nào chưa nên làm.</li>
             <li><b>Báo giá trọn gói:</b> ghi rõ làm gì, bao lâu xong. Không phát sinh.</li>
-            <li><b>Làm trên việc thật:</b> với 1–1, bạn tự làm và có người kèm. Với phần mềm, chúng tôi làm và thử trên dữ liệu của bạn trước khi giao.</li>
+            <li><b>Làm trên việc thật:</b> chúng tôi dựng tác nhân AI và thử trên dữ liệu của bạn trước khi giao.</li>
             <li><b>Bảo hành, duy trì:</b> có lỗi hoặc cần chỉnh, chúng tôi sửa.</li>
           </ol>
         </div>
@@ -692,8 +689,13 @@ footer a:hover{color:var(--accent)}
 </section>
 
 <!-- 5b. Ô lời khen chạy vòng. Lời thật: mảng LOI_KHEN cuối trang. Ô mẫu chỉ hiện khi xem trên máy (localhost), không hiện trên web thật. -->
-<section class="part" id="loi-khen" aria-label="Lời khách hàng" hidden>
-  <div class="khen"><div class="khen-ray" id="khenRay"></div></div>
+<section class="part" id="gia-tri" aria-label="Giá trị Gradisy mang lại" style="padding-top:0">
+  <div class="chay-ngang" aria-label="Hiệu quả, tiết kiệm, tối ưu, tự động, minh bạch, làm riêng cho bạn">
+    <ul class="chay-ray" id="chayRay">
+      <li>Hiệu quả</li><li>Tiết kiệm</li><li>Tối ưu</li><li>Tự động</li><li>Nhanh gọn</li><li>Chính xác</li><li>Minh bạch</li><li>Có người duyệt</li><li>Làm riêng cho bạn</li><li>Không phát sinh</li><li>Bảo hành, duy trì</li>
+    </ul>
+  </div>
+  <script>(function(){var r=document.getElementById('chayRay');if(!r)return;var n=r.children.length,h=r.innerHTML;r.innerHTML=h+h+h+h;Array.prototype.forEach.call(r.children,function(x,i){if(i>=n)x.setAttribute('aria-hidden','true')});})();</script>
 </section>
 
 <!-- 6. Đội ngũ -->
@@ -765,21 +767,9 @@ footer a:hover{color:var(--accent)}
    trangThai: "live" (đang chạy) hoặc "soon" (sắp mở). the: các thẻ chủ đề ngắn.
    Màu thẻ tự xoay vòng: trắng, xám, đen. */
 var DICH_VU = [
-  { ten: "Hướng dẫn 1–1", trangThai: "live", hinh: "kem",
-    diem: ["Xem nhu cầu của bạn trước", "Kèm bạn làm từ đầu đến cuối", "Hiểu từng bước, tự sửa được"], nhan: "Bạn tự làm, có người kèm",
-    cau: "“Tôi muốn tự làm và hiểu được.”",
-    vd: "bạn hay dựng video, cập nhật thông tin, làm báo cáo mỗi ngày? Học xong, bạn tự giao những việc đó cho AI.",
-    gia: "Báo giá sau khi xem nhu cầu.",
-    link: "#mot-mot", chuLink: "Bắt đầu tư vấn", tuVan: true },
-  { ten: "Phần mềm nhỏ", trangThai: "live", hinh: "khoi",
-    diem: ["Một công cụ cho một việc", "Dùng ngay, không phải học", "Thử trên dữ liệu thật trước khi giao"], nhan: "Chúng tôi làm · Một công cụ",
-    cau: "“Làm giúp tôi một công cụ.”",
-    vd: "chatbot trả lời khách trên web hoặc Zalo, bảng báo cáo tự cập nhật.",
-    gia: "Báo giá trọn gói, đã gồm bảo hành.",
-    link: "#mot-mot", chuLink: "Bắt đầu tư vấn", tuVan: true },
-  { ten: "Hệ thống trọn gói", trangThai: "live", hinh: "mang",
-    diem: ["Nhiều công cụ nối vào nhau", "Cả đội dùng chung một chỗ", "Mỗi người thấy đúng phần việc của mình"], nhan: "Chúng tôi làm · Cả hệ thống",
-    cau: "“Làm cho công ty tôi cả một hệ thống.”",
+  { ten: "Hệ thống tác nhân AI tuỳ chỉnh", trangThai: "live", hinh: "mang",
+    diem: ["Một hoặc nhiều tác nhân AI nối vào nhau", "Chạy trên file và quy trình của bạn", "Thử trên dữ liệu thật trước khi giao", "Có bước người duyệt cho việc quan trọng"], nhan: "Chúng tôi làm · Làm riêng cho bạn",
+    cau: "“Làm cho công ty tôi một hệ thống AI chạy đúng việc của tôi.”",
     vd: "chatbot nhận đơn → ghi vào kho → báo cáo cho chủ → nhắc nhân viên giao hàng.",
     gia: "Báo giá trọn gói, đã gồm bảo hành.",
     link: "#mot-mot", chuLink: "Bắt đầu tư vấn", tuVan: true }

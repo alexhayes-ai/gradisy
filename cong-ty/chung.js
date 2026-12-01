@@ -11,7 +11,7 @@ var LIEN_HE = { zalo: "0995556855", email: "" };
 /* Kịch bản trợ lý. Sửa câu chữ hoặc thêm lựa chọn ngay trong bảng này.
    goi: "hd" = Hướng dẫn 1–1, "tdh" = Phần mềm nhỏ, "pm" = Hệ thống trọn gói, "tv" = cần trao đổi trực tiếp */
 var KICH_BAN = {
-  chao: "Chào bạn. Mình là trợ lý của Gradisy. Trả lời 5 câu ngắn, mình gợi ý việc nào của bạn nên giao cho AI. Miễn phí.",
+  chao: "Chào bạn. Mình là trợ lý của Gradisy. Trả lời 5 câu ngắn, mình gợi ý việc nào của bạn nên giao cho tác nhân AI. Miễn phí.",
   nganh: {
     hoi: "Bạn đang làm lĩnh vực nào?",
     chon: [
@@ -45,12 +45,11 @@ var KICH_BAN = {
   },
   gio: { hoi: "Mỗi tuần việc đó lấy của bạn bao nhiêu giờ?", chon: ["Dưới 2 giờ", "2 đến 5 giờ", "Trên 5 giờ"] },
   nguoi: { hoi: "Bao nhiêu người sẽ dùng công cụ này?", chon: ["Chỉ mình tôi", "2–5 người", "Trên 5 người"] },
-  hocNhom: "Có thể học theo nhóm cho cả đội, chúng tôi trao đổi thêm khi liên hệ.",
-  muon: { hoi: "Bạn muốn thế nào?", chon: [ { chu: "Tự học để làm được", goi: "hd" }, { chu: "Giao hẳn cho Gradisy làm", goi: "giao" }, { chu: "Chưa biết, cần tư vấn", goi: "tv" } ] },
+  hocNhom: "",
+  muon: { hoi: "Bạn muốn thế nào?", chon: [ { chu: "Giao hẳn cho Gradisy làm", goi: "giao" }, { chu: "Chưa biết, cần tư vấn", goi: "tv" } ] },
   goi: {
-    hd:  { ten: "Hướng dẫn 1–1", vi: "Bạn muốn tự làm và hiểu được. Chúng tôi xem nhu cầu của bạn, rồi kèm bạn làm từ đầu đến cuối để bạn tự dùng AI cho việc này." },
-    tdh: { ten: "Phần mềm nhỏ", vi: "Việc của bạn chỉ cần một công cụ: chúng tôi làm, bạn dùng ngay, không phải học cách làm." },
-    pm:  { ten: "Hệ thống trọn gói", vi: "Việc của bạn cần nhiều công cụ nối vào nhau, nhiều người cùng dùng. Chúng tôi làm cả hệ thống chạy chung một chỗ." },
+    tdh: { ten: "Tác nhân AI cho một việc", vi: "Việc của bạn cần một tác nhân AI: chúng tôi dựng, bạn dùng ngay, không phải học cách làm." },
+    pm:  { ten: "Hệ thống nhiều tác nhân AI", vi: "Việc của bạn cần nhiều tác nhân AI nối vào nhau, nhiều người cùng dùng. Chúng tôi dựng cả hệ thống chạy chung một chỗ." },
     tv:  { ten: "Trao đổi trực tiếp", vi: "Việc của bạn cần nghe kỹ hơn trước khi gợi ý. Chúng tôi sẽ hỏi thêm vài câu rồi đề xuất cách làm." }
   },
   viDu: [
