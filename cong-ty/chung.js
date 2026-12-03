@@ -95,7 +95,8 @@ var KICH_BAN = {
   }
 
   /* nút liên hệ */
-  function linkZalo(tin) { return LIEN_HE.zalo ? "https://zalo.me/" + LIEN_HE.zalo.replace(/\D/g, "") : null; }
+  var NGOAI = !!(window.I18N && window.I18N.ngoai);   // 3/12: bản Anh/Hàn/Trung không dẫn khách sang Zalo (chỉ dùng được ở Việt Nam)
+  function linkZalo(tin) { return LIEN_HE.zalo && !NGOAI ? "https://zalo.me/" + LIEN_HE.zalo.replace(/\D/g, "") : null; }
   function linkEmail(tin) {
     return LIEN_HE.email ? "mailto:" + LIEN_HE.email + "?subject=" + encodeURIComponent("Tư vấn Gradisy") + (tin ? "&body=" + encodeURIComponent(tin) : "") : null;
   }
@@ -104,7 +105,7 @@ var KICH_BAN = {
     if (href) { a.href = href; if (a.dataset.lienHe === "zalo") { a.target = "_blank"; a.rel = "noopener"; } } else a.hidden = true;
   });
   var chuaCo = $("[data-chua-co-lien-he]");
-  if (chuaCo) chuaCo.hidden = !!(LIEN_HE.zalo || LIEN_HE.email);
+  if (chuaCo) chuaCo.hidden = !!((LIEN_HE.zalo && !NGOAI) || LIEN_HE.email);
 
   /* ---------- trợ lý tư vấn ---------- */
   var cfg = window.APP_CONFIG || {};
@@ -195,7 +196,7 @@ var KICH_BAN = {
       var lan = JSON.parse(luu("gr_tv_lan") || "[]").filter(function (t) { return Date.now() - t < 3600e3; });
       if (lan.length >= 3) { f.remove(); noi(KICH_BAN.quaLuot); return; }
       nut.disabled = true; nut.textContent = "Đang gửi…";
-      var duLieu = { ten: ten, lien_he: lh, ghi_chu: f.ghi_chu.value.trim() || null, nganh: tl.nganh, viec: tl.viec, gio: tl.gio, dang_dung: tl.dung, goi_y: tl.goiTen, trang: location.pathname };
+      var duLieu = { ten: ten, lien_he: lh, ghi_chu: ((NGOAI ? "[" + window.I18N.lang + "] " : "") + f.ghi_chu.value.trim()) || null, nganh: tl.nganh, viec: tl.viec, gio: tl.gio, dang_dung: tl.dung, goi_y: tl.goiTen, trang: location.pathname };
       gui(duLieu).then(function () {
         lan.push(Date.now()); luu("gr_tv_lan", JSON.stringify(lan));
         f.remove(); noi(KICH_BAN.xong); nutLienHe(true);
@@ -213,6 +214,7 @@ var KICH_BAN = {
     }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); });
   }
   function nutLienHe(daGui) {
+    if (NGOAI && daGui) return;
     var tin = (daGui ? "Mình vừa gửi yêu cầu tư vấn trên web.\n" : "Mình muốn tư vấn.\n") + tomTat();
     var o = el("div", { class: "opts" });
     var z = linkZalo(), m = linkEmail(tin);

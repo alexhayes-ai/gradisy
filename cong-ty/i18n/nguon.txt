@@ -1,0 +1,323 @@
+# Nguồn dịch cho trang công ty Gradisy. Mỗi dòng: tiếng Việt (đúng từng chữ như trên trang) || English || 한국어 || 中文(简体)
+# Sửa chữ Việt trên trang thì phải sửa cả cột đầu ở đây, rồi chạy: python i18n/build.py
+# Bản Hàn và Trung là BẢN NHÁP, cần người bản xứ rà soát trước khi đăng.
+Bỏ qua, tới nội dung || Skip to content || 본문으로 건너뛰기 || 跳到正文
+Giới thiệu || About || 소개 || 关于我们
+Minh bạch || Transparency || 투명성 || 透明可信
+Giải pháp || Solutions || 솔루션 || 解决方案
+Khách hàng || Customers || 고객 || 客户
+Đội ngũ || Team || 팀 || 团队
+Bắt đầu || Get started || 시작하기 || 开始
+Tư vấn miễn phí || Free consultation || 무료 상담 || 免费咨询
+Tự động hoá việc của bạn || Automate your work || 맞춤 제작 AI 에이전트로 || 用专属定制的 AI 智能体
+bằng tác nhân AI làm riêng. || with custom AI agents. || 업무를 자동화하세요. || 让你的工作自动化。
+Gradisy dựng hệ thống và giải pháp tuỳ chỉnh cho các tác nhân AI, chạy đúng việc của doanh nghiệp bạn. Mở từng bước, xem nó làm gì, và giải thích được cho cả đội. || Gradisy builds custom systems and solutions for AI agents that run exactly the work your business does. Open each step, see what it does, and explain it to your whole team. || Gradisy는 귀사의 실제 업무에 꼭 맞게 돌아가는 AI 에이전트용 맞춤 시스템과 솔루션을 구축합니다. 단계별로 열어 무엇을 하는지 확인하고 팀 전체에 설명할 수 있습니다. || Gradisy 为 AI 智能体搭建定制化的系统和解决方案，精准运行贵公司的实际业务。每一步都可以展开查看它做了什么，也能向整个团队解释清楚。
+Xem giải pháp || See solutions || 솔루션 보기 || 查看解决方案
+Đồng hành cùng AI, bằng việc thật || Working alongside AI, with real work || AI와 함께, 실제 업무로 || 与 AI 同行，用真实的工作
+Đồng hành cùng AI, bằng việc thật. || Working alongside AI, with real work. || AI와 함께, 실제 업무로. || 与 AI 同行，用真实的工作。
+Đã đồng hành cùng || Worked with || 함께한 고객 || 已合作客户
+Việc bạn làm tay, máy làm thế nào || What you do by hand, and how a machine does it || 직접 하던 일, 기계는 어떻게 할까요 || 你手工做的事，机器怎么做
+Một việc tưởng đơn giản, nối thêm vài bước là thành cả một hệ thống. Bấm dấu || A task that looks simple becomes a whole system once you connect a few more steps. Click the || 간단해 보이는 일도 몇 단계만 더 이으면 하나의 시스템이 됩니다. || 看似简单的一件事，再接上几个步骤，就成了一整套系统。点击
+để xem. || to see. || 버튼을 눌러 확인해 보세요. || 查看。
+Shop online || Online shop || 온라인 쇼핑몰 || 网店
+Công ty 30 người || 30-person company || 직원 30명 규모 회사 || 30 人公司
+Phòng khám || Clinic || 클리닉 || 诊所
+Khách sạn || Hotel || 호텔 || 酒店
+Việc cuối ngày của một shop bán trên 3 sàn || End-of-day routine of a shop selling on 3 marketplaces || 3개 마켓플레이스에서 판매하는 쇼핑몰의 하루 마감 업무 || 在 3 个电商平台开店的店铺的日终工作
+· Đã nối || · Connected || · 연결됨 || · 已连接
+bước || steps || 단계 || 步
+Xem lại từ đầu || Start over || 처음부터 다시 보기 || 从头再看
+Mỗi tối 21:00 || Every evening at 9 PM || 매일 저녁 9시 || 每晚 21:00
+Lấy đơn Shopee || Fetch Shopee orders || Shopee 주문 가져오기 || 获取 Shopee 订单
+Lấy đơn TikTok Shop || Fetch TikTok Shop orders || TikTok Shop 주문 가져오기 || 获取 TikTok Shop 订单
+Đọc tin nhắn Facebook || Read Facebook messages || Facebook 메시지 읽기 || 读取 Facebook 消息
+Gộp dữ liệu || Merge data || 데이터 병합 || 合并数据
+AI tóm tắt, phân loại đơn || AI summarizes and sorts orders || AI가 주문을 요약·분류 || AI 汇总并分类订单
+Email báo cáo cho chủ shop || Email report to the shop owner || 사장님께 보고서 이메일 발송 || 邮件向店主发送报告
+Vuốt ngang để xem hết sơ đồ. || Swipe sideways to see the whole diagram. || 옆으로 밀어 전체 다이어그램을 확인하세요. || 左右滑动查看完整流程图。
+Không muốn tự nối? || Don't want to connect it yourself? || 직접 연결하기 번거로우신가요? || 不想自己搭建？
+Bạn kể việc, Gradisy làm giúp. || Tell us the task, and Gradisy builds it for you. || 업무를 알려 주시면 Gradisy가 대신 만들어 드립니다. || 你说说要做的事，Gradisy 帮你做。
+Ví dụ minh hoạ, chưa phải khách hàng thật. || Illustrative example, not a real customer. || 설명용 예시이며 실제 고객이 아닙니다. || 示例仅作说明，并非真实客户。
+Gradisy dựng hệ thống và giải pháp tuỳ chỉnh cho các tác nhân AI (AI agent) của doanh nghiệp vừa và nhỏ. Mỗi công ty có một cách làm riêng: biểu mẫu riêng, file riêng, quy trình riêng. Vì vậy chúng tôi không bán giải pháp đóng sẵn. || Gradisy builds custom systems and solutions for the AI agents of small and medium-sized businesses. Every company works its own way: its own forms, its own files, its own processes. That is why we do not sell off-the-shelf solutions. || Gradisy는 중소기업의 AI 에이전트를 위한 맞춤 시스템과 솔루션을 구축합니다. 회사마다 일하는 방식이 다릅니다. 양식도, 파일도, 업무 절차도 모두 다릅니다. 그래서 저희는 기성품 솔루션을 판매하지 않습니다. || Gradisy 为中小企业的 AI 智能体（AI agent）搭建定制化的系统和解决方案。每家公司都有自己的做法：自己的表单、自己的文件、自己的流程。因此我们不卖现成的标准方案。
+Chúng tôi xem việc thật của bạn, chọn việc lặp lại tốn nhiều giờ nhất, rồi làm tác nhân AI chạy đúng việc đó trên chính file của bạn. || We look at your real work, pick the repetitive task that eats the most hours, and build an AI agent that does exactly that task on your own files. || 저희는 실제 업무를 살펴보고, 가장 많은 시간을 잡아먹는 반복 업무를 골라, 고객님의 파일 위에서 바로 그 업무를 수행하는 AI 에이전트를 만듭니다. || 我们先了解你的实际工作，挑出最耗时的重复性任务，然后打造一个直接在你自己的文件上完成这项任务的 AI 智能体。
+Gradisy bắt đầu từ tháng 11/2026. || Gradisy started in November 2026. || Gradisy는 2026년 11월에 시작했습니다. || Gradisy 成立于 2026 年 11 月。
+Thấy rõ + hiểu rõ + tin được AI || See, understand and trust your AI || 명확히 보고, 이해하고, 믿을 수 있는 AI || 看得清、懂得透、信得过的 AI
+Chọn mô hình AI hợp với việc, xem từng quyết định, và thêm bước người duyệt khi cần. || Choose the AI model that fits the job, see every decision, and add a human approval step when needed. || 업무에 맞는 AI 모델을 고르고, 모든 결정을 확인하며, 필요할 때 사람이 검토하는 단계를 추가하세요. || 为任务选择合适的 AI 模型，查看每一个决策，需要时加入人工审批环节。
+Thấy rõ mọi bước AI làm || See every step the AI takes || AI가 하는 모든 단계를 확인 || 看清 AI 做的每一步
+Mỗi việc được vẽ thành các bước như sơ đồ bên cạnh. Bạn mở từng bước, xem AI đã làm gì và vì sao. || Each task is drawn as steps, like the diagram beside this. Open any step to see what the AI did and why. || 모든 업무는 옆의 다이어그램처럼 단계로 그려집니다. 각 단계를 열어 AI가 무엇을, 왜 했는지 확인할 수 있습니다. || 每项任务都像旁边的流程图一样拆成步骤。你可以展开任意一步，查看 AI 做了什么、为什么这样做。
+Đặt luật cho việc AI được làm || Set rules for what the AI may do || AI가 할 수 있는 일에 규칙 설정 || 为 AI 能做的事设定规则
+Việc quan trọng như trả tiền hay gửi tin cho khách luôn có bước người duyệt trước. || Important actions such as paying money or messaging customers always go through a human approval step first. || 결제나 고객 메시지 발송 같은 중요한 작업은 항상 사람의 검토 단계를 먼저 거칩니다. || 付款、给客户发消息等重要操作，一律先经过人工审批。
+Dữ liệu ở lại chỗ của bạn || Your data stays with you || 데이터는 고객님 곁에 남습니다 || 数据留在你手中
+Chỉ đưa lên AI những gì cần cho việc. Thông tin cá nhân được bỏ trước khi xử lý, và bạn biết rõ dữ liệu của mình đi đâu. || Only what the task needs is sent to the AI. Personal information is removed before processing, and you know exactly where your data goes. || 업무에 필요한 정보만 AI에 전달합니다. 개인정보는 처리 전에 제거되며, 데이터가 어디로 가는지 정확히 알 수 있습니다. || 只把完成任务所需的内容交给 AI。个人信息在处理前会被移除，你也清楚知道数据去了哪里。
+Hoá đơn || New || 새 || 新
+mới || invoice || 송장 || 发票
+Đọc || Read || PDF || 读取
+file PDF || PDF || 파일 읽기 || PDF 文件
+Kiểm tra và || Check and || 확인 및 || 检查并
+đối chiếu hoá đơn || match invoices || 송장 대조 || 核对发票
+Khớp || Matches || 미지급금과 || 与应付
+công nợ? || payables? || 일치? || 账款相符？
+Lên lệnh || Create || 이체 || 生成
+chuyển khoản || bank transfer || 지시 생성 || 转账指令
+Báo nhóm Zalo || Notify the || 회계팀 || 通知
+kế toán || accounting team || 그룹에 알림 || 会计群
+Ghi vào bảng || Add to the || 검토 || 记入
+cần xem lại || review list || 목록에 기록 || 待复核表
+Email hỏi || Email the || 이메일 문의 || 邮件询问
+nhà cung cấp || suppliers || 공급업체 || 供应商
+Có || Yes || 예 || 是
+Không || No || 아니오 || 否
+Người duyệt || Approve || 승인자 || 审批人
+trước khi trả || payment || 지급 전 || 付款前
+Mô hình AI || AI model || AI 모델 || AI 模型
+Bộ nhớ || Memory || 메모리 || 记忆
+Công cụ || Tools || 도구 || 工具
+Claude hoặc || Claude or || Claude 또는 || Claude 或
+mô hình khác || another model || 다른 모델 || 其他模型
+Lịch sử || Invoice || 송장 || 发票
+hoá đơn || history || 내역 || 历史记录
+File công nợ || Payables || 미지급금 || 应付账款
+Hợp đồng || Contracts || 계약서 || 合同
+Tra mã số || Tax ID || 사업자번호 || 税号
+thuế || lookup || 조회 || 查询
+Hệ thống tác nhân AI làm riêng cho bạn || AI agent systems built just for you || 고객님만을 위한 AI 에이전트 시스템 || 为你量身定制的 AI 智能体系统
+Không có gói đóng sẵn. Chúng tôi dựng từ việc thật của bạn: một tác nhân AI cho một việc, hoặc nhiều tác nhân nối vào nhau cho cả đội. || No ready-made packages. We build from your real work: one AI agent for one task, or several agents connected together for the whole team. || 기성 패키지는 없습니다. 고객님의 실제 업무에서 출발해 구축합니다. 한 가지 업무를 위한 AI 에이전트 하나, 또는 팀 전체를 위해 서로 연결된 여러 에이전트입니다. || 没有现成的套餐。我们从你的实际工作出发：一个任务配一个 AI 智能体，或为整个团队把多个智能体连接起来。
+Chúng tôi làm · Làm riêng cho bạn || We build it · Made just for you || 저희가 구축 · 맞춤 제작 || 我们来做 · 为你定制
+Hệ thống tác nhân AI tuỳ chỉnh || Custom AI agent system || 맞춤형 AI 에이전트 시스템 || 定制 AI 智能体系统
+“Làm cho công ty tôi một hệ thống AI chạy đúng việc của tôi.” || “Build my company an AI system that does exactly my work.” || “우리 회사의 업무에 꼭 맞게 돌아가는 AI 시스템을 만들어 주세요.” || “为我的公司做一套 AI 系统，精准运行我的业务。”
+Một hoặc nhiều tác nhân AI nối vào nhau || One or several AI agents connected together || 하나 또는 여러 AI 에이전트를 서로 연결 || 一个或多个相互连接的 AI 智能体
+Chạy trên file và quy trình của bạn || Runs on your own files and processes || 고객님의 파일과 업무 절차 위에서 작동 || 基于你自己的文件和流程运行
+Thử trên dữ liệu thật trước khi giao || Tested on real data before delivery || 인도 전에 실제 데이터로 테스트 || 交付前用真实数据测试
+Có bước người duyệt cho việc quan trọng || Human approval step for important actions || 중요한 작업에는 사람의 검토 단계 포함 || 重要操作设有人工审批环节
+Ví dụ: || Example: || 예시: || 示例：
+chatbot nhận đơn → ghi vào kho → báo cáo cho chủ → nhắc nhân viên giao hàng. || a chatbot takes the order → updates the stock → reports to the owner → reminds the delivery staff. || 챗봇이 주문 접수 → 재고 기록 → 사장님께 보고 → 배송 직원에게 알림. || 聊天机器人接单 → 登记入库 → 向老板汇报 → 提醒配送人员。
+Báo giá trọn gói, đã gồm bảo hành. || Fixed-price quote, warranty included. || 패키지 견적, 보증 포함. || 整体一口价报价，已含质保。
+Bắt đầu tư vấn || Start consultation || 상담 시작 || 开始咨询
+Chưa biết chọn gì? Tư vấn miễn phí || Not sure what to choose? Free consultation || 무엇을 고를지 모르시나요? 무료 상담 || 不知道选什么？免费咨询
+Trả lời 5 câu trong khoảng 1 phút. Trợ lý gợi ý giải pháp hợp với bạn, rồi chúng tôi liên hệ lại để báo giá. || Answer 5 questions in about 1 minute. Our assistant suggests a fitting solution, then we contact you with a quote. || 약 1분 동안 5개의 질문에 답해 주세요. 어시스턴트가 알맞은 솔루션을 제안하면, 저희가 견적과 함께 연락드립니다. || 用大约 1 分钟回答 5 个问题。助手会推荐适合你的方案，随后我们联系你并给出报价。
+Cách chúng tôi làm || How we work || 진행 방식 || 我们的工作方式
+Nghe việc của bạn (miễn phí): || Listen to your work (free): || 업무 파악(무료): || 了解你的工作（免费）：
+chúng tôi chỉ ra phần nào AI làm được, phần nào chưa nên làm. || we show which parts AI can do and which parts it should not do yet. || AI가 할 수 있는 부분과 아직 맡기지 말아야 할 부분을 짚어 드립니다. || 我们会指出哪些部分 AI 能做，哪些暂时不宜交给 AI。
+Báo giá trọn gói: || Fixed-price quote: || 패키지 견적: || 整体报价：
+ghi rõ làm gì, bao lâu xong. Không phát sinh. || it states exactly what we do and how long it takes. No extra charges. || 무엇을 하고 얼마나 걸리는지 명확히 적습니다. 추가 비용은 없습니다. || 写明做什么、多久完成，不会有额外费用。
+Làm trên việc thật: || Built on real work: || 실제 업무 기반 구축: || 基于真实工作搭建：
+chúng tôi dựng tác nhân AI và thử trên dữ liệu của bạn trước khi giao. || we build the AI agent and test it on your data before handing it over. || AI 에이전트를 구축하고 인도하기 전에 고객님의 데이터로 테스트합니다. || 我们搭建 AI 智能体，并在交付前用你的数据测试。
+Bảo hành, duy trì: || Warranty and maintenance: || 보증 및 유지보수: || 质保与维护：
+có lỗi hoặc cần chỉnh, chúng tôi sửa. || if something breaks or needs adjusting, we fix it. || 오류가 있거나 조정이 필요하면 저희가 수정합니다. || 出现问题或需要调整，我们负责修改。
+Câu hỏi thường gặp || Frequently asked questions || 자주 묻는 질문 || 常见问题
+Tôi không rành công nghệ, có làm được không? || I'm not tech-savvy. Can I still do this? || 기술에 익숙하지 않은데 가능할까요? || 我不太懂技术，也能做吗？
+Được. Bạn chỉ cần kể việc đang làm hằng ngày. || Yes. You only need to describe the work you do every day. || 가능합니다. 매일 하시는 업무를 말씀해 주시기만 하면 됩니다. || 可以。你只需要讲讲每天在做的事。
+Có được dùng thử trước không? || Can I try it first? || 먼저 사용해 볼 수 있나요? || 可以先试用吗？
+Được. Chúng tôi làm một bản thử chạy trên dữ liệu mẫu của bạn, bạn dùng thử 7 ngày qua đường link của chúng tôi. Ưng rồi mới làm bản đầy đủ. || Yes. We build a trial version that runs on sample data from you, and you try it for 7 days through a link we send. Only when you are happy do we build the full version. || 가능합니다. 고객님이 주신 샘플 데이터로 체험 버전을 만들어 드리며, 저희가 보내는 링크로 7일간 사용해 보실 수 있습니다. 마음에 드실 때 정식 버전을 제작합니다. || 可以。我们用你提供的样本数据做一个试用版，你通过我们发送的链接试用 7 天。满意之后再做完整版。
+Mất bao lâu? || How long does it take? || 얼마나 걸리나요? || 需要多久？
+Báo rõ trong báo giá, trước khi bắt đầu làm. || Stated in the quote, before we start work. || 작업을 시작하기 전에 견적서에 명확히 안내합니다. || 开工前会在报价中写明。
+Có phải trả thêm phí AI hằng tháng không? || Do I pay extra monthly AI fees? || 매월 AI 이용료를 추가로 내야 하나요? || 需要另付每月的 AI 费用吗？
+Tuỳ công cụ. Nếu có, chúng tôi báo rõ con số trước khi làm. || It depends on the tools. If there are any, we tell you the exact amount before we start. || 사용하는 도구에 따라 다릅니다. 비용이 발생하면 작업 전에 정확한 금액을 안내해 드립니다. || 视所用工具而定。如果有，我们会在开工前告知具体金额。
+Dữ liệu của tôi có an toàn không? || Is my data safe? || 제 데이터는 안전한가요? || 我的数据安全吗？
+Chỉ đưa lên AI những gì cần cho việc. Thông tin cá nhân được bỏ trước khi xử lý. || Only what the task needs is sent to the AI. Personal information is removed before processing. || 업무에 필요한 정보만 AI에 전달합니다. 개인정보는 처리 전에 제거됩니다. || 只把任务所需的内容交给 AI。个人信息在处理前会被移除。
+Tư vấn có mất phí không? || Is the consultation free? || 상담은 유료인가요? || 咨询收费吗？
+Không. || No. || 아니요, 무료입니다. || 不收费。
+Việc chúng tôi không nhận || Work we do not take on || 저희가 맡지 않는 일 || 我们不接的事
+Dùng AI sai mục đích: lừa đảo, giả mạo người khác, tạo tin giả. || Misusing AI: fraud, impersonating others, creating fake news. || AI를 잘못된 목적으로 사용하는 일: 사기, 타인 사칭, 가짜 뉴스 제작. || 滥用 AI：诈骗、冒充他人、制造虚假信息。
+Dùng dữ liệu cá nhân của người khác khi họ chưa đồng ý. || Using other people's personal data without their consent. || 동의 없이 타인의 개인정보를 사용하는 일. || 未经他人同意使用其个人数据。
+Spam tin nhắn, tạo tài khoản ảo, hoặc việc trái điều khoản của nền tảng. || Spamming messages, creating fake accounts, or anything that breaks a platform's terms. || 스팸 메시지 발송, 가짜 계정 생성, 또는 플랫폼 약관에 어긋나는 일. || 群发垃圾信息、创建虚假账号，或违反平台条款的事。
+Làm giả giấy tờ, hoá đơn, hoặc dùng nội dung vi phạm bản quyền. || Forging documents or invoices, or using content that infringes copyright. || 서류나 송장 위조, 또는 저작권을 침해하는 콘텐츠 사용. || 伪造证件、发票，或使用侵犯版权的内容。
+Hứa kết quả trước khi xem việc thật. || Promising results before seeing the real work. || 실제 업무를 보기 전에 결과를 약속하는 일. || 在了解实际工作之前就承诺结果。
+Câu chuyện khách hàng || Customer stories || 고객 이야기 || 客户故事
+Việc thật chúng tôi đã làm cùng khách. || Real work we have done with our customers. || 고객과 함께 실제로 진행한 업무입니다. || 我们与客户一起完成的真实工作。
+Câu chuyện thật || A real story || 실제 사례 || 真实故事
+Làm video || Video production || 영상 제작 || 视频制作
+Cẩm Anh chỉ còn quay và duyệt, AI lo phần còn lại || Cẩm Anh now only films and approves, AI handles the rest || Cẩm Anh은 촬영과 검수만 하고 나머지는 AI가 맡습니다 || Cẩm Anh 现在只需拍摄和审核，其余交给 AI
+Chúng tôi dựng cho bạn ấy quy trình làm video tự động: tự lấy nội dung, tự lên kịch bản, tự cắt ghép. || We built an automated video workflow for Cẩm Anh: it gathers content, writes the script and edits the video by itself. || Cẩm Anh을 위해 자동 영상 제작 프로세스를 구축했습니다. 콘텐츠 수집, 대본 작성, 편집까지 자동으로 진행됩니다. || 我们为 Cẩm Anh 搭建了自动化的视频制作流程：自动获取内容、自动撰写脚本、自动剪辑拼接。
+Xem cách làm || See how it was done || 진행 방식 보기 || 查看做法
+Trước đây || Before || 이전 || 之前
+Tự tìm nội dung, tự viết kịch bản, tự cắt ghép từng video. || Finding content, writing scripts and editing every video by hand. || 콘텐츠 검색, 대본 작성, 영상 편집을 모두 직접 했습니다. || 自己找内容、自己写脚本、自己逐条剪辑视频。
+Cách làm || How we did it || 진행 방식 || 做法
+Dựng quy trình AI tự lấy nội dung, tự lên kịch bản và tự cắt ghép video. || Built an AI workflow that gathers content, writes scripts and edits videos automatically. || 콘텐츠 수집, 대본 작성, 영상 편집을 자동으로 처리하는 AI 프로세스를 구축했습니다. || 搭建了一套 AI 流程，自动获取内容、撰写脚本并剪辑视频。
+Kết quả || Result || 결과 || 成果
+Bạn ấy chỉ việc quay và duyệt. || All that is left is to film and approve. || 이제 촬영과 검수만 하면 됩니다. || 只需拍摄和审核即可。
+Tổng hợp file || File consolidation || 파일 취합 || 文件汇总
+Anh Lâm tiết kiệm hàng giờ tổng hợp file từ nhiều bên || Mr. Lâm saves hours consolidating files from multiple parties || Lâm 씨는 여러 기관의 파일을 취합하는 데 드는 시간을 몇 시간씩 절약합니다 || Lâm 先生节省了数小时的多方文件汇总时间
+Anh làm việc với nhiều bên một lúc, việc tổng hợp các file rất khó. Giờ anh đã hiểu cách làm cùng AI. || He works with many parties at once, which makes consolidating files hard. Now he understands how to work with AI. || 여러 기관과 동시에 일하다 보니 파일 취합이 매우 어려웠습니다. 이제는 AI와 함께 일하는 방법을 이해하게 되었습니다. || 他同时与多方合作，汇总文件非常困难。如今他已掌握与 AI 协作的方法。
+Anh Lâm || Mr. Lâm || Lâm 씨 || Lâm 先生
+Văn phòng nhà nước || Government office || 정부 기관 사무실 || 政府机关办公室
+Làm việc với nhiều bên cùng lúc, tổng hợp file và số liệu rất khó. || Working with many parties at once made consolidating files and figures very hard. || 여러 기관과 동시에 일하며 파일과 수치를 취합하는 일이 매우 어려웠습니다. || 同时与多方合作，汇总文件和数据非常困难。
+Cùng anh dựng cách tổng hợp file bằng AI, đến khi anh hiểu cách làm và tự làm được. || We built an AI-based way to consolidate files together with him, until he understood it and could do it himself. || 함께 AI로 파일을 취합하는 방법을 만들었고, 스스로 할 수 있을 때까지 곁에서 도왔습니다. || 与他一起搭建用 AI 汇总文件的方法，直到他理解并能自己操作。
+Tiết kiệm hàng giờ đồng hồ. || Saves hours of time. || 몇 시간을 절약합니다. || 节省了数小时。
+Muốn làm như vậy cho việc của bạn? || Want this for your own work? || 고객님의 업무에도 이렇게 해 보고 싶으신가요? || 想为你的工作也这样做吗？
+Hiệu quả || Efficient || 효율적 || 高效
+Tiết kiệm || Cost-saving || 비용 절감 || 节省
+Tối ưu || Optimized || 최적화 || 优化
+Tự động || Automated || 자동화 || 自动化
+Nhanh gọn || Quick and lean || 신속·간결 || 快捷
+Chính xác || Accurate || 정확성 || 精准
+Có người duyệt || Human-approved || 사람의 검토 || 人工审批
+Làm riêng cho bạn || Made just for you || 맞춤 제작 || 为你定制
+Không phát sinh || No extra charges || 추가 비용 없음 || 无额外费用
+Bảo hành, duy trì || Warranty and maintenance || 보증 및 유지보수 || 质保与维护
+“Tôi tin rằng khi ai cũng có AI làm trợ lý đắc lực, mỗi ngày làm việc sẽ bớt lặp lại, và mỗi người có thêm thời gian cho điều mình thật sự yêu.” || “I believe that when everyone has AI as a capable assistant, each working day becomes less repetitive, and everyone gains more time for what they truly love.” || “누구나 AI를 든든한 조력자로 갖게 되면, 하루의 업무에서 반복이 줄고 모두가 진정으로 사랑하는 일에 쓸 시간이 늘어날 것이라고 믿습니다.” || “我相信，当每个人都有 AI 这样得力的助手，每天的工作就会少一些重复，每个人也会有更多时间做自己真正热爱的事。”
+Sáng lập || Founder || 창업자 || 创始人
+Phụ trách kỹ thuật: duyệt và quyết phần kỹ thuật của mọi dự án Gradisy. || In charge of technology: reviews and decides the technical side of every Gradisy project. || 기술 총괄: 모든 Gradisy 프로젝트의 기술 부문을 검토하고 결정합니다. || 技术负责人：审核并决定每个 Gradisy 项目的技术方案。
+Data Scientist và nhà nghiên cứu AI hơn 5 năm, trợ giảng và thành viên cốt lõi của iTwin Lab (Trường Đại học Công nghệ Thông tin, ĐHQG-HCM), hướng Agentic AI và hệ thống đa tác nhân. Từng làm AI Engineer tại ITC Group và TMA Solutions. || Data Scientist and AI researcher with over 5 years of experience, teaching assistant and core member of iTwin Lab (University of Information Technology, VNU-HCM), focusing on Agentic AI and multi-agent systems. Previously an AI Engineer at ITC Group and TMA Solutions. || 5년 이상 경력의 데이터 사이언티스트 겸 AI 연구자이며, iTwin Lab(호치민시 국립대학교 정보기술대학교)의 조교이자 핵심 구성원으로 에이전틱 AI와 멀티 에이전트 시스템을 연구합니다. 이전에 ITC Group과 TMA Solutions에서 AI 엔지니어로 근무했습니다. || 拥有 5 年以上经验的数据科学家和 AI 研究者，iTwin Lab（胡志明市国家大学信息技术大学）的助教和核心成员，研究方向为 Agentic AI 与多智能体系统。曾任 ITC Group 和 TMA Solutions 的 AI 工程师。
+Đồng sáng lập · Giám đốc kỹ thuật (CTO) || Co-founder · Chief Technology Officer (CTO) || 공동 창업자 · 최고기술책임자(CTO) || 联合创始人 · 首席技术官（CTO）
+Bắt đầu từ một việc bạn đang làm tay || Start with one task you are doing by hand || 지금 직접 하고 있는 업무 하나로 시작하세요 || 从你现在手工做的一件事开始
+Nhắn Zalo || Message us on Zalo || Zalo로 문의 || 通过 Zalo 联系
+Gửi email || Send an email || 이메일 보내기 || 发送邮件
+Khoảng 1 phút · Không cần biết code · Báo giá trọn gói, đã gồm bảo hành và duy trì || About 1 minute · No coding needed · Fixed-price quote, warranty and maintenance included || 약 1분 · 코딩 지식 불필요 · 보증 및 유지보수가 포함된 패키지 견적 || 约 1 分钟 · 无需会写代码 · 整体报价，已含质保与维护
+Zalo và email đang cập nhật. Bấm “Tư vấn miễn phí” để để lại thông tin, chúng tôi sẽ liên hệ lại. || Our email is being set up. Click “Free consultation” to leave your details and we will get back to you. || 이메일 주소를 준비 중입니다. “무료 상담”을 눌러 연락처를 남겨 주시면 저희가 연락드립니다. || 我们的邮箱正在设置中。请点击“免费咨询”留下信息，我们会与你联系。
+Cộng đồng Gradisy || Gradisy Community (in Vietnamese) || Gradisy 커뮤니티(베트남어) || Gradisy 社区（越南语）
+Kênh YouTube || YouTube channel (in Vietnamese) || YouTube 채널(베트남어) || YouTube 频道（越南语）
+Chính sách quyền riêng tư || Privacy policy (in Vietnamese) || 개인정보 처리방침(베트남어) || 隐私政策（越南语）
+Điều khoản sử dụng || Terms of use (in Vietnamese) || 이용약관(베트남어) || 使用条款（越南语）
+© 2026 Gradisy, đội ngũ sáng lập. || © 2026 Gradisy, the founding team. || © 2026 Gradisy, 창업 팀. || © 2026 Gradisy，创始团队。
+Trợ lý Gradisy || Gradisy Assistant || Gradisy 어시스턴트 || Gradisy 助手
+Tư vấn miễn phí · khoảng 1 phút || Free consultation · about 1 minute || 무료 상담 · 약 1분 || 免费咨询 · 约 1 分钟
+Hàng sắp hết? || Stock running low? || 재고 부족? || 库存不足？
+Tạo đơn nhập hàng || Create a purchase order || 발주서 생성 || 创建进货单
+Cập nhật tồn kho || Update stock levels || 재고 업데이트 || 更新库存
+Chủ shop duyệt || Shop owner approves || 사장님 승인 || 店主审批
+Nhắn Zalo khách chưa nhận hàng || Message customers who haven't received goods || 미수령 고객에게 메시지 발송 || 给未收货的客户发消息
+Xuất hoá đơn điện tử || Issue e-invoices || 전자 송장 발행 || 开具电子发票
+Lưu chứng từ vào Drive || Save documents to Drive || 증빙 서류를 Drive에 저장 || 将凭证存入 Drive
+Gộp kết quả || Merge results || 결과 병합 || 合并结果
+Báo nhóm Zalo nội bộ || Notify the internal team chat || 내부 팀 채팅방에 알림 || 通知内部群
+AI dự báo nhập hàng tuần sau || AI forecasts next week's restocking || AI가 다음 주 입고량 예측 || AI 预测下周进货量
+Nhắc lịch giao hàng || Remind of delivery schedule || 배송 일정 알림 || 提醒送货安排
+Lưu lịch sử bán hàng || Save sales history || 판매 내역 저장 || 保存销售记录
+Báo cáo cuối tháng || End-of-month report || 월말 보고서 || 月末报告
+AI vận hành cho 5 đội ngũ khác nhau || AI running operations for 5 different teams || 5개 팀의 운영을 맡는 AI || AI 为 5 个不同团队运营
+8:00 mỗi sáng || Every morning at 8 AM || 매일 아침 8시 || 每天早上 8:00
+Đội kinh doanh || Sales team || 영업팀 || 销售团队
+Đội kế toán || Accounting team || 회계팀 || 会计团队
+Đội kho || Warehouse team || 창고팀 || 仓库团队
+Đội chăm sóc khách || Customer care team || 고객 지원팀 || 客户服务团队
+Đội nhân sự || HR team || 인사팀 || 人事团队
+Gộp báo cáo 5 đội || Merge the 5 team reports || 5개 팀 보고서 병합 || 合并 5 个团队的报告
+AI vận hành: tổng hợp, tìm việc trễ || Operations AI: summarizes, finds late tasks || 운영 AI: 종합 및 지연 업무 탐지 || 运营 AI：汇总并找出延误事项
+Báo cáo sáng cho giám đốc || Morning report to the director || 이사님께 아침 보고 || 向总经理发送晨报
+Có việc trễ hạn? || Any overdue tasks? || 기한을 넘긴 업무가 있나요? || 有逾期事项？
+Nhắc người phụ trách qua Zalo || Remind the owner by message || 담당자에게 메시지로 알림 || 通过消息提醒负责人
+Lưu nhật ký vận hành || Save the operations log || 운영 로그 저장 || 保存运营日志
+Trưởng đội xác nhận || Team lead confirms || 팀장 확인 || 组长确认
+Trợ lý AI hỏi đáp quy trình || AI assistant answers process questions || 업무 절차 문의에 답하는 AI 어시스턴트 || AI 助手解答流程问题
+Phân quyền tài liệu theo đội || Set document access by team || 팀별 문서 권한 설정 || 按团队分配文档权限
+Lên lịch họp tuần || Schedule the weekly meeting || 주간 회의 일정 수립 || 安排周会
+Bảng theo dõi cho giám đốc || Tracking dashboard for the director || 이사님을 위한 현황판 || 总经理跟踪看板
+AI đề xuất việc cần ưu tiên || AI suggests priorities || AI가 우선순위 제안 || AI 建议优先事项
+Gửi tổng kết tuần || Send the weekly summary || 주간 요약 발송 || 发送周总结
+Giám đốc duyệt kế hoạch || Director approves the plan || 이사님 계획 승인 || 总经理审批计划
+Đặt lịch, nhắc lịch và chăm sóc sau khám || Booking, reminders and post-visit care || 예약, 일정 알림, 진료 후 관리 || 预约、提醒与诊后关怀
+Khách nhắn đặt lịch || Patient messages to book || 고객이 예약 메시지 전송 || 客户发消息预约
+Kiểm tra lịch trống || Check open slots || 빈 시간 확인 || 查看空档
+Tìm hồ sơ bệnh nhân cũ || Find the patient's past record || 기존 환자 기록 조회 || 查找旧病历
+AI xếp lịch phù hợp || AI picks a suitable slot || AI가 알맞은 일정 배정 || AI 安排合适时间
+Gửi xác nhận qua Zalo || Send confirmation by message || 메시지로 확인 발송 || 发送确认消息
+Trước giờ hẹn 1 ngày || 1 day before the appointment || 예약 하루 전 || 预约前 1 天
+Nhắc lịch tự động || Automatic reminder || 자동 일정 알림 || 自动提醒
+Khách xác nhận? || Patient confirms? || 고객이 확인했나요? || 客户确认？
+Giữ lịch hẹn || Keep the appointment || 예약 유지 || 保留预约
+Báo lễ tân gọi lại || Ask reception to call back || 접수처에 재연락 요청 || 通知前台回电
+Đơn thuốc, hoá đơn || Prescription, invoice || 처방전, 송장 || 处方、发票
+Cập nhật hồ sơ điều trị || Update the treatment record || 진료 기록 업데이트 || 更新诊疗记录
+Bác sĩ duyệt || Doctor approves || 의사 승인 || 医生审批
+Gửi hướng dẫn sau khám || Send after-visit instructions || 진료 후 안내 발송 || 发送诊后指导
+Sau 7 ngày || After 7 days || 7일 후 || 7 天后
+AI hỏi thăm, nhắc tái khám || AI checks in and reminds of follow-up || AI가 안부를 묻고 재진 안내 || AI 回访并提醒复诊
+Báo cáo doanh thu tháng || Monthly revenue report || 월간 매출 보고서 || 月度营收报告
+Chatbot tự động trả lời và chăm sóc khách || Chatbot that answers and takes care of guests automatically || 고객 응대와 관리를 자동으로 하는 챗봇 || 自动答复并关怀客人的聊天机器人
+Khách nhắn Facebook, Zalo, web || Guest messages via Facebook, chat apps, web || 고객이 Facebook, 메신저, 웹으로 문의 || 客人通过 Facebook、聊天应用、网站留言
+Chatbot AI trả lời 24/7 || AI chatbot replies 24/7 || AI 챗봇이 24시간 응답 || AI 聊天机器人 24 小时答复
+Khách hỏi gì? || What is the guest asking? || 고객이 무엇을 묻나요? || 客人问什么？
+Phòng trống, giá phòng || Room availability and rates || 객실 현황 및 요금 || 空房与房价
+Tiện ích, quy định || Facilities and rules || 편의시설 및 규정 || 设施与规定
+Chỉ đường, giờ nhận phòng || Directions and check-in time || 길 안내, 체크인 시간 || 路线指引与入住时间
+Muốn đặt phòng? || Wants to book a room? || 객실을 예약하시나요? || 想订房？
+Giữ phòng, gửi link đặt cọc || Hold the room, send a deposit link || 객실 확보 및 예약금 링크 발송 || 保留房间并发送定金链接
+Chuyển cho lễ tân || Hand over to reception || 프런트로 전달 || 转交前台
+Lưu vào hệ thống đặt phòng || Save to the booking system || 예약 시스템에 저장 || 存入订房系统
+Trước ngày khách đến || Before the guest arrives || 투숙 전날 || 客人到店前
+Gửi hướng dẫn nhận phòng || Send check-in instructions || 체크인 안내 발송 || 发送入住指引
+Gửi hoá đơn đặt cọc || Send the deposit invoice || 예약금 송장 발송 || 发送定金发票
+Hỏi nhu cầu đưa đón || Ask about transfer needs || 픽업 필요 여부 문의 || 询问接送需求
+Sau khi trả phòng || After check-out || 체크아웃 후 || 退房后
+AI xin đánh giá, gửi ưu đãi || AI asks for a review and sends an offer || AI가 리뷰 요청 및 혜택 발송 || AI 邀请评价并发送优惠
+Báo cáo công suất phòng || Room occupancy report || 객실 가동률 보고서 || 客房入住率报告
+# ---- thuộc tính (aria-label, alt) và tiêu đề trang ----
+Các phần của hồ sơ || Page sections || 페이지 섹션 || 页面栏目
+Mục lục hồ sơ || Table of contents || 목차 || 目录
+Chọn ví dụ || Choose an example || 예시 선택 || 选择示例
+Nối thêm bước || Add a step || 단계 추가 || 添加步骤
+Sơ đồ: email hoá đơn mới, đọc file PDF, AI kiểm tra và đối chiếu, nếu khớp công nợ thì lên lệnh chuyển khoản, người duyệt rồi báo nhóm Zalo; nếu không khớp thì ghi vào bảng cần xem lại và email hỏi nhà cung cấp. AI dùng mô hình AI, lịch sử hoá đơn, file công nợ Excel, hợp đồng và tra mã số thuế. || Diagram: a new invoice email arrives, the PDF is read, the AI checks and matches it; if it matches the payables, a bank transfer is prepared, an approver signs off, then the accounting team is notified; if not, it goes to a review list and the supplier is emailed. The AI uses an AI model, invoice history, an Excel payables file, contracts and tax ID lookup. || 다이어그램: 새 송장 이메일이 도착하면 PDF를 읽고 AI가 확인·대조합니다. 미지급금과 일치하면 이체 지시를 생성하고, 승인자가 승인한 뒤 회계팀에 알립니다. 일치하지 않으면 검토 목록에 기록하고 공급업체에 이메일로 문의합니다. AI는 AI 모델, 송장 내역, Excel 미지급금 파일, 계약서, 사업자번호 조회를 활용합니다. || 流程图：收到新的发票邮件，读取 PDF，AI 检查并核对；与应付账款相符则生成转账指令，由审批人批准后通知会计群；不符则记入待复核表并邮件询问供应商。AI 会用到 AI 模型、发票历史、Excel 应付账款文件、合同和税号查询。
+Giá trị Gradisy mang lại || Value Gradisy delivers || Gradisy가 제공하는 가치 || Gradisy 带来的价值
+Hiệu quả, tiết kiệm, tối ưu, tự động, minh bạch, làm riêng cho bạn || Efficient, cost-saving, optimized, automated, transparent, made just for you || 효율, 비용 절감, 최적화, 자동화, 투명성, 맞춤 제작 || 高效、节省、优化、自动化、透明、为你定制
+Người trước || Previous person || 이전 사람 || 上一位
+Người tiếp theo || Next person || 다음 사람 || 下一位
+Đội ngũ, lướt ngang để xem từng người || Team, swipe sideways to see each person || 팀 소개, 옆으로 밀어 한 사람씩 확인 || 团队，左右滑动查看每位成员
+Ảnh chân dung Alex Hayes || Portrait of Alex Hayes || Alex Hayes 프로필 사진 || Alex Hayes 肖像照
+Ảnh chân dung anh Tuấn || Portrait of Tuấn || Tuấn 프로필 사진 || Tuấn 肖像照
+Alex Hayes, người sáng lập Gradisy, trong ngày tốt nghiệp || Alex Hayes, founder of Gradisy, on his graduation day || Gradisy 창업자 Alex Hayes, 졸업식 날 || Gradisy 创始人 Alex Hayes 的毕业典礼照
+Đóng trợ lý || Close the assistant || 어시스턴트 닫기 || 关闭助手
+Hồ sơ công ty · Gradisy || Gradisy · Company profile || Gradisy · 회사 소개 || Gradisy · 公司简介
+Gradisy: hệ thống và giải pháp tuỳ chỉnh cho các tác nhân AI (AI agent) của doanh nghiệp vừa và nhỏ. Tư vấn miễn phí, báo giá trọn gói, đã gồm bảo hành và duy trì. || Gradisy: custom systems and solutions for the AI agents of small and medium-sized businesses. Free consultation, fixed-price quotes, warranty and maintenance included. || Gradisy: 중소기업의 AI 에이전트를 위한 맞춤 시스템과 솔루션. 무료 상담, 패키지 견적, 보증 및 유지보수 포함. || Gradisy：为中小企业的 AI 智能体（AI agent）提供定制化系统与解决方案。免费咨询，整体报价，含质保与维护。
+# ---- trợ lý tư vấn (chung.js) ----
+Chào bạn. Mình là trợ lý của Gradisy. Trả lời 5 câu ngắn, mình gợi ý việc nào của bạn nên giao cho tác nhân AI. Miễn phí. || Hello! I'm Gradisy's assistant. Answer 5 short questions and I'll suggest which of your tasks to hand over to an AI agent. It's free. || 안녕하세요. Gradisy 어시스턴트입니다. 5개의 짧은 질문에 답해 주시면 어떤 업무를 AI 에이전트에게 맡기면 좋을지 제안해 드립니다. 무료입니다. || 你好！我是 Gradisy 的助手。回答 5 个简短的问题，我会建议你的哪些工作适合交给 AI 智能体。完全免费。
+Bạn đang làm lĩnh vực nào? || Which field do you work in? || 어떤 분야에서 일하고 계신가요? || 你从事哪个行业？
+Bán hàng online || Online selling || 온라인 판매 || 网络销售
+Phòng khám, spa, dịch vụ đặt lịch || Clinic, spa, or appointment-based service || 클리닉, 스파, 예약제 서비스 || 诊所、水疗、预约制服务
+Văn phòng, công ty || Office or company || 사무실, 회사 || 办公室、公司
+Làm nội dung, video || Content or video creation || 콘텐츠·영상 제작 || 内容、视频创作
+Lĩnh vực khác || Another field || 기타 분야 || 其他行业
+Việc nào bạn làm đi làm lại mà thấy mệt nhất? || Which repetitive task wears you out the most? || 반복해서 하는 일 중 가장 힘든 일은 무엇인가요? || 你反复做、又最累的是哪件事？
+Gom đơn từ nhiều sàn về một bảng || Collect orders from several marketplaces into one sheet || 여러 마켓플레이스의 주문을 하나의 표로 취합 || 把多个平台的订单汇总到一张表
+Làm báo cáo doanh thu, tồn kho || Prepare revenue and stock reports || 매출·재고 보고서 작성 || 制作营收与库存报告
+Trả lời mãi những câu khách hỏi giống nhau || Answering the same customer questions again and again || 고객의 똑같은 질문에 계속 답변 || 一遍遍回答客户的相同问题
+Đặt lịch và nhắc lịch khách || Booking and reminding customers of appointments || 고객 예약 및 일정 알림 || 为客户预约并提醒日程
+Quản lý hồ sơ khách || Managing customer records || 고객 기록 관리 || 管理客户档案
+Trả lời câu hỏi thường gặp || Answering frequently asked questions || 자주 묻는 질문에 답변 || 回答常见问题
+Làm báo cáo từ file Excel || Building reports from Excel files || Excel 파일로 보고서 작성 || 用 Excel 文件做报告
+Gom dữ liệu từ nhiều file || Gathering data from many files || 여러 파일에서 데이터 취합 || 从多个文件汇总数据
+Hỏi đáp quy trình, mẫu biểu nội bộ || Answering questions on internal processes and forms || 사내 절차·양식 문의 응대 || 解答内部流程与表单问题
+Lên ý tưởng, viết kịch bản || Coming up with ideas and writing scripts || 아이디어 구상 및 대본 작성 || 构思创意、撰写脚本
+Cắt ghép, làm phụ đề video || Editing videos and adding subtitles || 영상 편집 및 자막 제작 || 剪辑视频、制作字幕
+Đăng bài, trả lời bình luận || Posting and replying to comments || 게시물 업로드 및 댓글 응답 || 发布内容、回复评论
+Nhập liệu, làm báo cáo || Data entry and reporting || 데이터 입력 및 보고서 작성 || 录入数据、制作报告
+Chăm sóc, nhắc lịch khách || Customer care and appointment reminders || 고객 관리 및 일정 알림 || 客户关怀与日程提醒
+Trả lời câu hỏi lặp lại || Answering repeated questions || 반복되는 질문에 답변 || 回答重复的问题
+Việc khác (tự ghi) || Something else (write it in) || 기타 (직접 입력) || 其他（自行填写）
+Việc đó là gì? || What is that task? || 어떤 업무인가요? || 具体是什么事？
+Tiếp || Next || 다음 || 下一步
+Mỗi tuần việc đó lấy của bạn bao nhiêu giờ? || How many hours a week does that task take from you? || 그 업무에 매주 몇 시간이 걸리나요? || 这件事每周占用你多少小时？
+Dưới 2 giờ || Under 2 hours || 2시간 미만 || 不到 2 小时
+2 đến 5 giờ || 2 to 5 hours || 2~5시간 || 2 到 5 小时
+Trên 5 giờ || Over 5 hours || 5시간 이상 || 超过 5 小时
+Bao nhiêu người sẽ dùng công cụ này? || How many people will use this tool? || 이 도구를 몇 명이 사용하나요? || 会有多少人使用这个工具？
+Chỉ mình tôi || Just me || 저 혼자 || 只有我
+2–5 người || 2–5 people || 2~5명 || 2–5 人
+Trên 5 người || More than 5 people || 5명 이상 || 5 人以上
+Bạn muốn thế nào? || How would you like to proceed? || 어떻게 진행하고 싶으신가요? || 你希望怎么做？
+Giao hẳn cho Gradisy làm || Hand it over to Gradisy completely || Gradisy에 전적으로 맡기기 || 完全交给 Gradisy 来做
+Chưa biết, cần tư vấn || Not sure, I need advice || 아직 모르겠어요, 상담이 필요해요 || 还不确定，需要咨询
+Tác nhân AI cho một việc || An AI agent for one task || 한 가지 업무를 위한 AI 에이전트 || 针对单一任务的 AI 智能体
+Việc của bạn cần một tác nhân AI: chúng tôi dựng, bạn dùng ngay, không phải học cách làm. || Your task needs an AI agent: we build it, you use it right away, with nothing to learn. || 고객님의 업무에는 AI 에이전트가 필요합니다. 저희가 구축하고 고객님은 바로 사용하시면 되며, 따로 배우실 필요가 없습니다. || 你的工作需要一个 AI 智能体：我们来搭建，你直接使用，无需学习操作。
+Hệ thống nhiều tác nhân AI || A multi-agent AI system || 다중 AI 에이전트 시스템 || 多智能体 AI 系统
+Việc của bạn cần nhiều tác nhân AI nối vào nhau, nhiều người cùng dùng. Chúng tôi dựng cả hệ thống chạy chung một chỗ. || Your work needs several AI agents connected together, used by many people. We build the whole system so it runs in one place. || 고객님의 업무에는 서로 연결된 여러 AI 에이전트가 필요하며 여러 명이 함께 사용합니다. 저희가 전체 시스템을 한곳에서 돌아가도록 구축합니다. || 你的工作需要多个相互连接的 AI 智能体，并由多人共同使用。我们会搭建整套系统，让它们在同一处运行。
+Trao đổi trực tiếp || Talk it through directly || 직접 상담 || 直接沟通
+Việc của bạn cần nghe kỹ hơn trước khi gợi ý. Chúng tôi sẽ hỏi thêm vài câu rồi đề xuất cách làm. || We need to hear more about your task before suggesting anything. We will ask a few more questions and then propose an approach. || 제안을 드리기 전에 업무에 대해 더 자세히 들어야 합니다. 몇 가지 질문을 더 드린 뒤 진행 방법을 제안해 드리겠습니다. || 在给出建议之前，我们需要更仔细地了解你的工作。我们会再问几个问题，然后提出做法。
+Ví dụ tương tự: shop online bán 3 nơi, thay việc chép đơn mỗi tối bằng một bảng tự cập nhật. || A similar example: an online shop selling in 3 places replaced copying orders every night with a self-updating sheet. || 비슷한 사례: 3곳에서 판매하는 온라인 쇼핑몰이 매일 밤 주문을 옮겨 적던 일을 자동으로 갱신되는 표로 대체했습니다. || 类似案例：在 3 个地方开店的网店，把每晚手抄订单改成了自动更新的表格。
+Ví dụ tương tự: phòng khám nha, làm phần đặt lịch và nhắc lịch trước. || A similar example: a dental clinic starts with booking and appointment reminders. || 비슷한 사례: 치과 클리닉에서 예약과 일정 알림부터 먼저 구축했습니다. || 类似案例：牙科诊所先从预约和提前提醒做起。
+Ví dụ tương tự: công ty 30 người, trợ lý AI trả lời câu hỏi về quy trình và mẫu biểu. || A similar example: a 30-person company with an AI assistant that answers questions about processes and forms. || 비슷한 사례: 직원 30명 규모의 회사에서 AI 어시스턴트가 업무 절차와 양식에 대한 질문에 답합니다. || 类似案例：一家 30 人的公司，用 AI 助手解答流程和表单方面的问题。
+Ví dụ tương tự: người làm video để AI lên kịch bản, cắt ghép, chỉ còn quay và duyệt. || A similar example: a video creator lets AI write the script and edit, and only films and approves. || 비슷한 사례: 영상 제작자가 대본과 편집은 AI에 맡기고 촬영과 검수만 합니다. || 类似案例：视频创作者让 AI 写脚本和剪辑，自己只负责拍摄和审核。
+Việc này hiện còn nhỏ. Khi trao đổi, chúng tôi sẽ nói thẳng nếu chưa đáng làm. || This task is still small. When we talk, we will tell you plainly if it is not worth doing yet. || 현재로서는 규모가 작은 업무입니다. 상담 시 아직 진행할 가치가 없다면 솔직하게 말씀드리겠습니다. || 这件事目前规模还比较小。沟通时，如果暂时不值得做，我们会直接告诉你。
+Đây là gợi ý ban đầu. Chúng tôi xem việc thật rồi mới báo giá trọn gói. || This is an initial suggestion. We look at the real work before giving a fixed-price quote. || 초기 제안입니다. 실제 업무를 살펴본 뒤에 패키지 견적을 드립니다. || 这只是初步建议。我们了解实际工作之后，才会给出整体报价。
+Đã nhận. Chúng tôi liên hệ lại trong 24 giờ. || Received. We will get back to you within 24 hours. || 접수되었습니다. 24시간 이내에 연락드리겠습니다. || 已收到。我们会在 24 小时内与你联系。
+Chưa gửi được. Bạn nhắn thẳng cho chúng tôi nhé: || Couldn't send it. Please contact us directly: || 전송하지 못했습니다. 저희에게 직접 문의해 주세요: || 发送失败。请直接联系我们：
+Bạn đã gửi rồi. Chúng tôi sẽ liên hệ sớm. || You have already sent a request. We will contact you soon. || 이미 요청을 보내셨습니다. 곧 연락드리겠습니다. || 你已经提交过了，我们会尽快联系你。
+Tên của bạn || Your name || 성함 || 你的姓名
+Số Zalo hoặc email để chúng tôi liên hệ || Email or phone number so we can reach you || 연락받으실 이메일 또는 전화번호 || 供我们联系你的邮箱或电话
+Ghi thêm (không bắt buộc) || Additional notes (optional) || 추가 메모(선택) || 补充说明（选填）
+Gửi cho Gradisy || Send to Gradisy || Gradisy에 보내기 || 发送给 Gradisy
+Bạn điền tên giúp mình nhé. || Please enter your name. || 성함을 입력해 주세요. || 请填写你的姓名。
+Số Zalo (9–11 chữ số) hoặc email chưa đúng. || The phone number or email address is not valid. || 전화번호 또는 이메일 주소가 올바르지 않습니다. || 电话号码或邮箱地址不正确。
+Đang gửi… || Sending… || 전송 중… || 发送中…
+Zalo và email đang cập nhật. Tạm thời bạn để lại bình luận trên kênh YouTube của chúng tôi: || Our email is being set up. For now, please leave a comment on our YouTube channel: || 이메일 주소를 준비 중입니다. 우선 저희 YouTube 채널에 댓글을 남겨 주세요: || 我们的邮箱正在设置中。暂时请在我们的 YouTube 频道留言：
+Mở kênh YouTube || Open the YouTube channel || YouTube 채널 열기 || 打开 YouTube 频道
