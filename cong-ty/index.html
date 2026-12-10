@@ -185,6 +185,8 @@ p{margin:0 0 16px}
 .sv .vd{font-size:14.5px;border-top:1px solid #262626;padding-top:12px}
 .sv .vd b{color:var(--ink)}
 .sv .gia{margin-top:auto;padding-top:8px;font-weight:600;color:var(--ink);font-size:15px}
+.sv .gia b{font-size:24px;letter-spacing:-.02em}
+.sv .gia-ghi{color:var(--muted);font-size:13.5px;margin:6px 0 0}
 .sv a.nut{margin-top:14px;display:flex;justify-content:center;align-items:center;min-height:48px;padding:12px;font-weight:700;text-decoration:none;color:var(--ink);border:1px solid #333;border-radius:10px;transition:background .2s,color .2s}
 .sv a.nut:hover,.sv.noi a.nut{background:var(--accent);color:#000;border-color:var(--accent)}
 @media (prefers-reduced-motion:reduce){.sv{transition:none}}
@@ -630,7 +632,8 @@ footer a:hover{color:var(--accent)}
   <div class="wrap">
     <h2>Hệ thống tác nhân AI làm riêng cho bạn</h2>
     <p class="lead">Không có gói đóng sẵn. Chúng tôi dựng từ việc thật của bạn: một tác nhân AI cho một việc, hoặc nhiều tác nhân nối vào nhau cho cả đội.</p>
-    <div class="grid" id="dsDichVu" style="max-width:560px"></div>
+    <div class="grid g3" id="dsDichVu"></div>
+    <p class="note-sm" style="margin-top:28px">Chưa chắc chọn ai? Bạn cần người chỉ đường, chọn Alex. Bạn đã có đường, cần người soi, chọn anh Tuấn.</p>
 
     <div class="deal" id="mot-mot">
       <div>
@@ -775,8 +778,24 @@ var DICH_VU = [
     cau: "“Làm cho công ty tôi một hệ thống AI chạy đúng việc của tôi.”",
     vd: "chatbot nhận đơn → ghi vào kho → báo cáo cho chủ → nhắc nhân viên giao hàng.",
     gia: "Báo giá trọn gói, đã gồm bảo hành.",
-    link: "#mot-mot", chuLink: "Bắt đầu tư vấn", tuVan: true }
+    link: "#mot-mot", chuLink: "Bắt đầu tư vấn", tuVan: true },
+  /* 10/12 Tư vấn 1–1 (Sir chốt). Giá của Alex = số giờ đã live × 1.000đ: mỗi lần có số giờ mới, đổi SO_GIO_LIVE ở dòng dưới. */
+  { ten: "Cùng Alex Hayes, từ đầu đến cuối", trangThai: "live", hinh: "kem", nhan: "Tư vấn 1–1 · Cùng Alex Hayes",
+    cau: "Nên thuê khi bạn có một việc cụ thể muốn giao cho AI nhưng chưa biết bắt đầu từ đâu.",
+    diem: ["Một người ngồi cùng bạn từ lúc chọn việc đến lúc việc chạy được", "Học cách nghĩ để dùng AI hiệu quả nhất: hỏi gì, kiểm gì, giao gì", "Có tài liệu riêng làm theo việc của bạn"],
+    hop: "chủ shop, freelancer, nhân viên văn phòng.",
+    giaSo: "SO_GIO_LIVE", giaDv: " / giờ", ghiGia: "Giá tính theo số giờ Alex đã live với AI, cập nhật theo thời gian.",
+    link: "#mot-mot", chuLink: "Đặt buổi 1–1", tuVan: true },
+  { ten: "Hỏi anh Tuấn, khi việc đã vượt quá tự làm", trangThai: "live", hinh: "khoi", nhan: "Tư vấn kỹ thuật · Cùng anh Tuấn",
+    cau: "Nên thuê khi việc của bạn đã vượt quá mức tự mày mò.",
+    diem: ["Thiết kế hệ thống nhiều tác nhân AI phối hợp, chia việc, kiểm soát lỗi", "Cho AI trả lời đúng từ tài liệu và dữ liệu riêng của công ty, và đo độ đúng", "Hệ thống chạy sai, chậm hoặc tốn tiền, chưa rõ lỗi ở đâu", "Đưa bản thử lên chạy thật: ổn định, có người duyệt, có nhật ký", "Có dữ liệu, muốn biết nên phân tích hay dự báo thế nào"],
+    nhanDuoc: "một người nghiên cứu và xây dựng hệ thống AI hơn 5 năm cùng mổ xẻ vấn đề, sơ đồ thiết kế hoặc danh sách chỗ cần sửa, và câu trả lời thẳng: làm được hay nên bỏ.",
+    hop: "lập trình viên, đội kỹ thuật nhỏ đã có sản phẩm.",
+    giaSo: "1.000.000đ", giaDv: " / giờ", ghiGia: "Việc ngoài phạm vi, anh sẽ nói thẳng ngay buổi đầu.",
+    link: "#mot-mot", chuLink: "Đặt buổi hỏi đáp", tuVan: true }
 ];
+var SO_GIO_LIVE = 175;   // số giờ live của Alex tính đến 10/12/2026 (Sir báo). Giá 1–1 của Alex = SO_GIO_LIVE × 1.000đ
+function vnd(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.') + 'đ'; }
 var ICON = {
   clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
   download: '<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>',
@@ -928,7 +947,12 @@ ICON.model = '<rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 3v4M1
     if (d.cau) inner.appendChild(el('p', 'cau', d.cau));
     if (d.diem) { var ul = el('ul'); d.diem.forEach(function(t){ ul.appendChild(el('li', '', t)); }); inner.appendChild(ul); }
     if (d.vd) { var v = el('p', 'vd'); v.appendChild(el('b', '', 'Ví dụ: ')); v.appendChild(document.createTextNode(d.vd)); inner.appendChild(v); }
-    inner.appendChild(el('p', 'gia', d.gia));
+    if (d.nhanDuoc) { var nd = el('p', 'vd'); nd.appendChild(el('b', '', 'Bạn nhận được: ')); nd.appendChild(document.createTextNode(d.nhanDuoc)); inner.appendChild(nd); }
+    if (d.hop) { var hp = el('p', 'vd'); hp.appendChild(el('b', '', 'Hợp với: ')); hp.appendChild(document.createTextNode(d.hop)); inner.appendChild(hp); }
+    var g = el('p', 'gia');
+    if (d.giaSo) { g.appendChild(el('b', '', d.giaSo === 'SO_GIO_LIVE' ? vnd(SO_GIO_LIVE * 1000) : d.giaSo)); g.appendChild(el('span', '', d.giaDv)); } else g.textContent = d.gia;
+    inner.appendChild(g);
+    if (d.ghiGia) inner.appendChild(el('p', 'gia-ghi', d.ghiGia));
     var a = el('a', 'nut', d.chuLink); a.href = d.link; if (d.tuVan) a.setAttribute('data-tu-van', '');
     inner.appendChild(a);
     c.appendChild(inner); box.appendChild(c);
@@ -1299,6 +1323,6 @@ ICON.model = '<rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 3v4M1
 })();
 </script>
 <script src="../config.js?v=5"></script>
-<script src="chung.js?v=9"></script>
+<script src="chung.js?v=10"></script>
 </body>
 </html>
