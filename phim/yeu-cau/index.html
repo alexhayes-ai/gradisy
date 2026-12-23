@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Yêu cầu làm phim · G-Film (nội bộ)</title>
+<link rel="icon" type="image/svg+xml" href="../anh/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../phim.css?v=3">
+<style>
+main{max-width:860px;margin:0 auto;padding:40px 16px 80px}
+#ds article{border-top:1px solid var(--vien);padding:24px 0;display:grid;gap:10px}
+#ds article.xong{opacity:.55}
+#ds p{white-space:pre-wrap;overflow-wrap:anywhere}
+#ds small{color:var(--chu2);font-size:15px}
+#ds label{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}
+#ds input{width:22px;height:22px;accent-color:var(--cam)}
+#tt{color:var(--chu2);margin:12px 0 28px}
+</style>
+</head>
+<body>
+<!-- Trang nội bộ: luật quyền trên Supabase chỉ cho tài khoản trong bảng admins xem. Đăng nhập ở trang Gradisy trước. -->
+<main>
+  <h1>Yêu cầu làm phim</h1>
+  <p id="tt" role="status">Đang tải…</p>
+  <div id="ds"></div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="../../config.js?v=5"></script>
+<script>
+(async () => {
+  const tt = document.getElementById("tt"), ds = document.getElementById("ds"), c = window.APP_CONFIG || {};
+  if (!c.SUPABASE_URL || !window.supabase) { tt.textContent = "Chưa kết nối được Supabase."; return; }
+  const sb = window.supabase.createClient(c.SUPABASE_URL, c.SUPABASE_ANON_KEY);
+  const s = await sb.auth.getSession();
+  if (!s.data.session) { tt.innerHTML = 'Bạn chưa đăng nhập. <a href="../../">Đăng nhập ở trang Gradisy</a> rồi mở lại trang này.'; return; }
+  const r = await sb.from("yeu_cau_phim").select("*").order("tao_luc", { ascending: false }).limit(200);
+  if (r.error) { tt.textContent = "Chưa đọc được: " + r.error.message; return; }
+  if (!r.data.length) { tt.textContent = "Chưa có yêu cầu nào, hoặc tài khoản này không phải quản trị."; return; }
+  const gio = new Intl.DateTimeFormat("vi-VN", { dateStyle: "short", timeStyle: "short" });
+  const them = (cha, the, chu) => { const x = document.createElement(the); x.textContent = chu; cha.append(x); return x; };
+  for (const k of r.data) {
+    const a = document.createElement("article"); if (k.da_lien_he) a.className = "xong";
+    them(a, "h3", `${k.ho_ten} · ${k.lien_he}`);
+    them(a, "small", `${gio.format(new Date(k.tao_luc))} · ${k.loai === "quang_cao" ? "Quảng cáo" : "Phim cá nhân"}`);
+    them(a, "p", k.y_tuong);
+    const ct = [["Sản phẩm", k.san_pham], ["Người xem", k.nguoi_xem], ["Dài", k.thoi_luong_giay && k.thoi_luong_giay + " giây"], ["Khung", k.ty_le], ["Hạn", k.han_giao],
+      ["Ngân sách", k.ngan_sach], ["Tham khảo", k.link_tham_khao], ["Đến từ", k.nguon]].filter(x => x[1]).map(x => x.join(": ")).join("\n");
+    if (ct) them(a, "p", ct);
+    const l = document.createElement("label"), o = document.createElement("input"); o.type = "checkbox"; o.checked = k.da_lien_he;
+    l.append(o, "Đã liên hệ"); a.append(l);
+    o.addEventListener("change", async () => {
+      const u = await sb.from("yeu_cau_phim").update({ da_lien_he: o.checked }).eq("id", k.id);
+      if (u.error) { o.checked = !o.checked; tt.textContent = "Chưa lưu được, thử lại nhé."; } else a.className = o.checked ? "xong" : "";
+    });
+    ds.append(a);
+  }
+  tt.textContent = `${r.data.length} yêu cầu, mới nhất ở trên.`;
+})();
+</script>
+</body>
+</html>

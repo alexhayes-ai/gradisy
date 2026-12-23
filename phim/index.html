@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>G-Film</title>
+<meta name="description" content="Bạn kể ý tưởng hoặc gửi kịch bản, G-Film làm thành phim bằng AI. Nhận phim cá nhân và video quảng cáo cho doanh nghiệp.">
+<meta property="og:title" content="G-Film. Bạn có ý tưởng. Chúng tôi làm phim.">
+<meta property="og:description" content="Phim ngắn và video quảng cáo làm bằng AI, từ vài dòng bạn kể.">
+<meta property="og:image" content="https://gradisy.com/phim/anh/chia-se.jpg">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/svg+xml" href="anh/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="phim.css?v=3">
+</head>
+<body>
+<a class="skip" href="#gui">Tới phần gửi ý tưởng</a>
+
+<header class="top">
+  <a class="ten" href="#dau"><img src="anh/logo-sang.svg" alt="G-Film" width="124" height="32"></a>
+  <nav aria-label="Mục chính"><a href="#quang-cao">Quảng cáo</a><a href="#tu-mot-cau">Cách làm</a><a href="#phim-mau">Phim ngắn</a><a href="#nhan-lam">Nhận làm</a><a href="#hoi-dap">Hỏi đáp</a></nav>
+  <a class="nut nho" href="#gui">Kể ý tưởng</a>
+</header>
+
+<main>
+<section class="dau" id="dau">
+  <picture class="nen"><source media="(max-width:860px)" srcset="video/mo-dau-doc.jpg"><img src="video/mo-dau.jpg" alt=""></picture>
+  <video class="nen" id="mo-dau" muted loop playsinline aria-hidden="true"></video>
+  <div class="loi">
+    <h1><span>Bạn có ý tưởng.</span> <span>Chúng tôi làm phim.</span></h1>
+    <p>Phim ngắn và video quảng cáo làm bằng AI, từ vài dòng bạn kể.</p>
+    <div class="hang"><a class="nut" href="#gui">Kể ý tưởng của bạn</a><a class="nut vien" href="#quang-cao">Xem video mẫu</a></div>
+  </div>
+</section>
+
+<section class="qc" id="quang-cao">
+  <div class="tieu khoi"><h2>Video quảng cáo</h2><p>Bốn kiểu, bốn cách bán hàng. Đây là phim mẫu studio tự ra đề, tên cửa hàng chỉ là ví dụ.</p></div>
+  <div id="ke-qc"></div>
+</section>
+
+<section class="hanh" id="tu-mot-cau" aria-labelledby="h-hanh">
+  <h2 class="an" id="h-hanh">Từ một câu thành một cảnh phim</h2>
+  <div class="san">
+    <div class="man">
+      <div class="lop cau"><p>“Ba mình lái tàu. Lần nào về ngang nhà, ba cũng kéo hai tiếng còi.”</p></div>
+      <div class="lop"><video data-canh="phac" poster="canh/phac.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+      <div class="lop chia" id="chia"><video data-canh="dan" poster="canh/dan.jpg" muted loop playsinline preload="none" aria-hidden="true"></video>
+        <div class="nua"><video data-canh="anime" poster="canh/anime.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+        <span class="net trai">Tranh dân gian</span><span class="net phai">Anime</span>
+        <input type="range" id="keo" min="4" max="96" value="50" aria-label="Kéo để so hai nét vẽ"><i class="vach" aria-hidden="true"></i></div>
+      <div class="lop"><video data-canh="dien" poster="canh/dien.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+    </div>
+    <ol class="buoc" id="buoc">
+      <li><button type="button">Bạn kể một câu</button><p>Vài dòng là đủ. Có kịch bản thì studio giữ nguyên lời của bạn.</p></li>
+      <li><button type="button">Studio hỏi lại và vẽ phác</button><p>Bạn nhận kịch bản, giá, ngày giao và số lần sửa. Đồng ý rồi mới làm.</p></li>
+      <li><button type="button">Bạn chọn nét vẽ</button><p>Xem ảnh mẫu từ chính câu chuyện của mình và chọn bằng mắt.</p></li>
+      <li><button type="button">Nhận phim</button><p>Bạn xem bản nháp, góp ý, rồi nhận bản cuối.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="mau" id="phim-mau">
+  <h2 class="an">Phim ngắn</h2>
+  <div id="ke"></div>
+</section>
+
+<section class="khoi nhan" id="nhan-lam">
+  <article>
+    <h2>Cho riêng bạn</h2>
+    <ul><li>Quà tặng ba mẹ</li><li>Chuyện của hai người</li><li>Thơ, truyện ngắn</li><li>Một ý tưởng chỉ có vài dòng</li></ul>
+    <p>Bạn chỉ cần có ý tưởng. Muốn nhân vật giống người thật thì thêm ảnh rõ mặt.</p>
+    <a class="nut vien" href="#gui" data-loai="ca_nhan">Kể chuyện của bạn</a>
+  </article>
+  <article>
+    <h2>Cho việc kinh doanh</h2>
+    <ul><li>Quán ăn, quán cà phê</li><li>Sản phẩm mới</li><li>Dịch vụ, cửa tiệm</li><li>Trường học, lớp học</li></ul>
+    <p>Bạn cần có tên, sản phẩm và điều muốn người xem làm. Ảnh thật giúp phim giống thật hơn.</p>
+    <a class="nut vien" href="#gui" data-loai="quang_cao">Đặt phim quảng cáo</a>
+  </article>
+</section>
+
+<section class="khoi" id="hoi-dap">
+  <div class="tieu"><h2>Điều nên biết trước khi đặt</h2></div>
+  <div class="hoi">
+    <details open><summary>Giá bao nhiêu?</summary><p>Giá tùy độ dài, số cảnh và nét vẽ, nên studio báo sau khi hiểu yêu cầu. Gửi ý tưởng thì chưa mất phí và chưa phải cam kết gì.</p></details>
+    <details><summary>AI chưa làm tốt điều gì?</summary><p>Chữ đọc được trên hình, gương, đám đông, và cảnh nhiều người chạm vào nhau dễ bị sai. Nếu ý tưởng của bạn có những cảnh này, studio sẽ đề xuất cách quay khác trước khi làm.</p></details>
+    <details><summary>Có đưa người thật vào phim được không?</summary><p>Được, nếu bạn có ảnh rõ mặt và người đó đồng ý. Studio không làm phim giả lời nói hay hành động của người khác.</p></details>
+    <details><summary>Phim có ghi là làm bằng AI không?</summary><p>Có. Studio gắn nhãn để người xem biết hình ảnh do AI tạo ra.</p></details>
+    <details><summary>Ý tưởng của tôi có bị dùng lại không?</summary><p>Studio chỉ dùng nội dung bạn gửi để liên hệ và làm phim cho bạn. Muốn đăng phim của bạn làm mẫu thì studio sẽ xin phép trước.</p></details>
+  </div>
+</section>
+
+<section class="gui" id="gui">
+  <div class="tieu">
+    <h2>Phim của bạn kể chuyện gì?</h2>
+    <p>Bốn ô đầu là đủ để bắt đầu. Studio sẽ liên hệ lại theo số hoặc email bạn để lại.</p>
+    <p class="lh">Muốn nhắn thẳng: <a href="https://zalo.me/0995556855" target="_blank" rel="noopener">Zalo 0995 556 855</a> hoặc <a href="mailto:gradisy.vn@gmail.com">gradisy.vn@gmail.com</a></p>
+  </div>
+  <form id="don" novalidate>
+    <fieldset class="chon"><legend>Bạn cần làm</legend>
+      <label><input type="radio" name="loai" id="loai-cn" value="ca_nhan" checked><span>Phim cá nhân</span></label>
+      <label><input type="radio" name="loai" id="loai-qc" value="quang_cao"><span>Quảng cáo</span></label>
+    </fieldset>
+    <div class="o"><label for="y_tuong">Ý tưởng hoặc kịch bản</label><textarea id="y_tuong" name="y_tuong" rows="6" maxlength="4000" aria-describedby="l-y_tuong"></textarea><p class="loi-o" id="l-y_tuong"></p></div>
+    <div class="doi">
+      <div class="o"><label for="ho_ten">Tên của bạn</label><input id="ho_ten" name="ho_ten" autocomplete="name" maxlength="80" aria-describedby="l-ho_ten"><p class="loi-o" id="l-ho_ten"></p></div>
+      <div class="o"><label for="lien_he">Số điện thoại, Zalo hoặc email</label><input id="lien_he" name="lien_he" maxlength="120" aria-describedby="l-lien_he"><p class="loi-o" id="l-lien_he"></p></div>
+    </div>
+    <details class="them"><summary>Thêm chi tiết nếu bạn đã biết</summary>
+      <div class="doi">
+        <div class="o" id="o-sp" hidden><label for="san_pham">Sản phẩm hoặc dịch vụ</label><input id="san_pham" name="san_pham" maxlength="200"></div>
+        <div class="o"><label for="nguoi_xem">Phim dành cho ai xem?</label><input id="nguoi_xem" name="nguoi_xem" maxlength="200"></div>
+        <div class="o"><label for="thoi_luong_giay">Độ dài mong muốn</label><select id="thoi_luong_giay" name="thoi_luong_giay"><option value="">Chưa biết</option><option value="15">Khoảng 15 giây</option><option value="30">Khoảng 30 giây</option><option value="60">Khoảng 1 phút</option><option value="120">Khoảng 2 phút</option></select></div>
+        <div class="o"><label for="ty_le">Khung hình</label><select id="ty_le" name="ty_le"><option value="">Chưa biết</option><option value="9:16">Dọc, xem trên điện thoại</option><option value="16:9">Ngang, YouTube hoặc màn hình lớn</option></select></div>
+        <div class="o"><label for="han_giao">Cần trước ngày</label><input type="date" id="han_giao" name="han_giao"></div>
+        <div class="o"><label for="ngan_sach">Ngân sách dự kiến</label><input id="ngan_sach" name="ngan_sach" maxlength="80"></div>
+        <div class="o"><label for="link_tham_khao">Link video bạn thích</label><input id="link_tham_khao" name="link_tham_khao" inputmode="url" maxlength="500"></div>
+      </div>
+    </details>
+    <div class="bay" aria-hidden="true"><label for="bay">Để trống ô này</label><input id="bay" name="bay" tabindex="-1" autocomplete="off"></div>
+    <div class="o"><label class="dong-y"><input type="checkbox" id="dong_y_lien_he" name="dong_y_lien_he" aria-describedby="l-dong_y_lien_he"><span>Tôi đồng ý để G-Film lưu thông tin này và liên hệ lại về yêu cầu làm phim. <a href="../privacy.html">Quyền riêng tư</a></span></label><p class="loi-o" id="l-dong_y_lien_he"></p></div>
+    <button class="nut" id="nut-gui">Gửi yêu cầu</button>
+    <p class="tin" id="tin" role="alert"></p>
+  </form>
+  <div class="xong" id="xong" tabindex="-1" hidden>
+    <h3 id="xong-tieu"></h3><p id="xong-loi"></p>
+    <button type="button" class="nut vien" id="gui-nua">Gửi ý tưởng khác</button>
+  </div>
+</section>
+</main>
+
+<footer class="khoi">
+  <a class="ten" href="#dau"><img src="anh/logo-sang.svg" alt="G-Film" width="124" height="32"></a>
+  <p>Phim trên trang là phim mẫu. “Lá thư cuối cùng” và quảng cáo tiệm sửa xe có hình tạo bằng AI. Phin cà phê là hình 3D, đoàn tàu và lớp tiếng Anh là hình vẽ bằng máy.</p>
+  <p><a href="../privacy.html">Quyền riêng tư</a></p>
+</footer>
+
+<dialog id="rap" aria-labelledby="rap-ten"><video id="rap-phim" controls playsinline></video><div><b id="rap-ten"></b><a class="nut nho" id="rap-dat" href="#gui" data-loai="ca_nhan">Làm kiểu này</a><button type="button" id="dong">Đóng</button></div></dialog>
+
+<script src="../config.js?v=5"></script>
+<script src="phim.js?v=3"></script>
+</body>
+</html>
