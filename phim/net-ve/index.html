@@ -23,10 +23,15 @@ nav{position:sticky;top:0;z-index:3;background:var(--nen);padding:10px 0}
 .hang button{flex:none;min-height:44px;padding:0 16px;border-radius:22px;background:var(--mat);white-space:nowrap}
 .hang button[aria-pressed=true]{background:var(--chu);color:#0b0b0c}
 main{padding:0 max(4vw,16px)}
-section{padding:34px 0 12px;scroll-margin-top:70px}
-section>div:first-child{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:6px 32px;align-items:end;margin-bottom:16px}
+section{padding:20px 0 12px}
+section>.dau{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:6px 32px;align-items:end;margin-bottom:16px}
 h2{font-size:clamp(24px,3.4vw,34px);line-height:1.1;font-weight:620;font-stretch:108%;margin:0}
 section p{margin:0;color:var(--mo)}section p b{color:var(--chu);font-weight:500}
+[hidden]{display:none!important}
+.bia{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:26px 12px;padding-top:26px}
+.bia a{display:grid;grid-template-columns:1fr auto;gap:10px 12px;align-items:baseline;color:var(--chu);text-decoration:none}.bia b{font-weight:600}.bia span{color:var(--mo);font-size:15px;white-space:nowrap}
+.bia img{grid-column:1/-1;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:var(--mat)}.bia a:hover b{text-decoration:underline}
+.lui{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:22px;background:var(--mat);color:var(--chu);text-decoration:none;margin:0 0 22px}.luoi+.lui{margin:26px 0 0}
 .luoi{display:flex;flex-wrap:wrap;gap:8px}
 .o{position:relative;flex:var(--r) 1 calc(var(--r)*var(--cao));aspect-ratio:var(--r);max-width:calc(var(--r)*var(--cao)*1.55);--cao:210px;border-radius:6px;overflow:hidden;background:var(--mat)}
 .o>button:first-child{display:block;width:100%;height:100%;padding:0}
@@ -35,7 +40,6 @@ section p{margin:0;color:var(--mo)}section p b{color:var(--chu);font-weight:500}
 .o.chon img{opacity:.75}
 .tim{position:absolute;right:6px;bottom:6px;min-height:44px;padding:0 14px;border-radius:22px;background:#0b0b0ce0;font-size:14px}
 .chon .tim{background:var(--cam);color:#150a04;font-weight:600}
-.them{margin-top:12px;min-height:44px;padding:0 18px;border-radius:22px;background:var(--mat)}
 #thanh{position:fixed;inset:auto 0 0;z-index:5;background:var(--chu);color:#0b0b0c;padding:12px max(4vw,16px) max(12px,env(safe-area-inset-bottom,0px));display:flex;gap:12px;align-items:center;flex-wrap:wrap}
 #thanh[hidden]{display:none}
 #anh{display:flex;gap:6px}#anh .cat{width:auto;height:48px;border-radius:4px}#anh button{padding:0}
@@ -53,12 +57,12 @@ dialog#xem{border:0;padding:0;background:#0b0b0c;color:var(--chu);width:100vw;he
 #ke small{font-size:13px;color:var(--mo);overflow-wrap:anywhere}a{color:var(--cam)}
 .doi{display:flex;gap:8px}
 footer{padding:40px max(4vw,16px);color:var(--mo);max-width:760px}
-@media(max-width:760px){.o{--cao:150px}section>div:first-child{grid-template-columns:minmax(0,1fr)}
+@media(max-width:760px){.bia{grid-template-columns:1fr 1fr;gap:22px 10px}.bia a{grid-template-columns:1fr;gap:4px}.bia img{margin-bottom:6px}.o{--cao:150px}section>.dau{grid-template-columns:minmax(0,1fr)}
 #xem[open]{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}#ke{max-height:52dvh;padding:18px 16px}}
 </style></head><body>
 <div class="ve"><a href="../"><img src="../anh/logo-sang.svg" alt="G-Film, về trang chính" width="124" height="32"></a><a href="../">Về trang chính</a></div>
 <header><h1>Bạn muốn phim trông như thế nào?</h1>
-<p>Xem lướt, thấy hình nào hợp thì bấm Chọn, tối đa ba hình. Không cần biết tên kiểu vẽ. Đây là hình tham khảo để chọn phong cách, phần lớn là tranh và phim từ kho mở, không phải phim của G-Film trừ khi có ghi.</p></header>
+<p>Bấm vào một ảnh để xem các mẫu của kiểu đó, thấy hợp thì bấm Chọn, tối đa ba mẫu. Đây là hình tham khảo để chọn phong cách, phần lớn là tranh và phim từ kho mở, không phải phim của G-Film trừ khi có ghi.</p></header>
 <nav aria-label="Nhóm nét vẽ"><div class="hang" id="bo"></div></nav>
 <main id="chinh"><p id="cho">Đang tải mẫu…</p></main>
 <footer>Phim của G-Film có dùng AI, và một số hình mẫu ghi tên G-Film cũng tạo bằng AI. Tranh, ảnh tư liệu và khung hình phim mẫu lấy từ kho mở, đã thu nhỏ hoặc cắt viền; bấm vào từng hình để xem tác giả, nguồn và giấy phép. Các bảo tàng, hãng phim và tác giả không liên kết với G-Film.</footer>
@@ -70,8 +74,8 @@ footer{padding:40px max(4vw,16px);color:var(--mo);max-width:760px}
 <a class="chinh" href="https://www.facebook.com/profile.php?id=61597904492365" target="_blank" rel="noopener">Mở trang Facebook G-Film</a><a href="https://zalo.me/0995556855" target="_blank" rel="noopener">Mở Zalo</a><button id="gd">Quay lại chọn tiếp</button></dialog>
 <script>
 {
-const $=i=>document.getElementById(i),KEY='gfilm-net-ve',MAX=3,DAU=12;
-let nhom=[],mau=[],bo='Tất cả',chon=[],mo=new Set(),dang=null;
+const $=i=>document.getElementById(i),KEY='gfilm-net-ve',MAX=3,P=document.querySelector('header'),NAV=document.querySelector('nav');
+let nhom=[],mau=[],bo='Tất cả',chon=[],dang=null,cuon=0;
 try{chon=JSON.parse(localStorage.getItem(KEY))||[]}catch(e){}
 const luu=()=>{try{localStorage.setItem(KEY,JSON.stringify(chon));localStorage.setItem(KEY+'-chu',chon.length?tin():'')}catch(e){}};
 const el=(t,p={},...c)=>{const e=Object.assign(document.createElement(t),p);e.append(...c);return e};
@@ -90,15 +94,17 @@ function thanh(){
   nhan(`Đã chọn ${chon.length} trên ${MAX} mẫu`)}
 function o(m){const d=el('div',{className:'o'});d.dataset.ma=m.ma;d.style.setProperty('--r',(m.w/m.h).toFixed(3));
   d.append(el('button',{ariaLabel:`Xem lớn ${m.ma}, ${ten(m)}`,onclick:()=>xem(m)},el('span',{className:'cat'},cat(m,'n'))),el('button',{className:'tim',onclick:()=>doi(m)}));return d}
+const kieu=()=>nhom.find(g=>g.id===location.hash.slice(1));      // đang xem kiểu nào; không có thì hiện ảnh đại diện các kiểu
+const cua=g=>mau.filter(m=>m.g===g.id);
 function ve(){
-  $('bo').replaceChildren(...['Tất cả',...new Set(nhom.map(g=>g.bo))].map(b=>{const e=el('button',{onclick:()=>{bo=b;ve();if(scrollY>$('chinh').offsetTop)$('chinh').scrollIntoView()}},b);e.setAttribute('aria-pressed',b===bo);return e}));
-  $('chinh').style.scrollMarginTop='70px';
-  $('chinh').replaceChildren(...nhom.filter(g=>bo==='Tất cả'||g.bo===bo).map(g=>{
-    const l=mau.filter(m=>m.g===g.id),het=mo.has(g.id)||l.length<=DAU+2;
-    const s=el('section',{id:g.id},el('div',{},el('h2',{},g.ten),el('p',{},g.ta+' ',el('b',{},'Hợp với: '+g.hop.toLowerCase()+'.'))),el('div',{className:'luoi'},...(het?l:l.slice(0,DAU)).map(o)));
-    if(!het)s.append(el('button',{className:'them',onclick:e=>{mo.add(g.id);e.target.previousSibling.append(...l.slice(DAU).map(o));e.target.remove();dau()}},`Xem thêm ${l.length-DAU} mẫu`));
-    return s}));dau()}
-const ds=()=>mau.filter(m=>bo==='Tất cả'||nhom.find(g=>g.id===m.g).bo===bo);
+  const g=kieu();P.hidden=NAV.hidden=!!g;
+  if(g){$('chinh').replaceChildren(el('section',{id:'kieu'},el('a',{className:'lui',href:'#'},'← Tất cả kiểu'),
+    el('div',{className:'dau'},el('h2',{},g.ten),el('p',{},g.ta+' ',el('b',{},'Hợp với: '+g.hop.toLowerCase()+'.'))),
+    el('div',{className:'luoi'},...cua(g).map(o)),el('a',{className:'lui',href:'#'},'← Tất cả kiểu')));dau();return}
+  $('bo').replaceChildren(...['Tất cả',...new Set(nhom.map(g=>g.bo))].map(b=>{const e=el('button',{onclick:()=>{bo=b;ve()}},b);e.setAttribute('aria-pressed',b===bo);return e}));
+  $('chinh').replaceChildren(el('div',{className:'bia'},...nhom.filter(g=>bo==='Tất cả'||g.bo===bo).map(g=>el('a',{href:'#'+g.id,onclick:()=>{cuon=scrollY}},el('img',{src:`bia/${g.id}.webp`,alt:'',loading:'lazy',width:480,height:600}),el('b',{},g.ten),el('span',{},cua(g).length+' mẫu')))))}
+addEventListener('hashchange',()=>{if($('xem').open)$('xem').close();ve();scrollTo({top:kieu()?0:cuon,behavior:'instant'})});
+const ds=()=>cua(kieu());
 function nut(){const c=chon.includes(dang.ma);$('xchon').textContent=c?'Bỏ chọn mẫu này':chon.length>=MAX?'Đã đủ ba mẫu, hãy bỏ bớt một':'Chọn mẫu này';$('xchon').disabled=!c&&chon.length>=MAX}
 function xem(m){dang=m;const g=nhom.find(x=>x.id===m.g);$('to').style.setProperty('--r',m.w/m.h);$('to').ariaLabel=m.ten;$('to').replaceChildren(cat(m,'n'),cat(m,'l'));$('xt').textContent=g.ten;
   $('xta').textContent=g.ta;$('xhop').replaceChildren(el('b',{},'Hợp với: '),g.hop.toLowerCase()+'.');
@@ -114,7 +120,6 @@ $('chep').onclick=async()=>{$('gc').value=tin();$('gui').showModal();
   try{await navigator.clipboard.writeText(tin());$('gl').textContent='Đã chép sẵn nội dung dưới đây. Mở trang, bấm Nhắn tin rồi dán vào.'}
   catch(e){$('gl').textContent='Chép nội dung dưới đây rồi dán vào tin nhắn.';$('gc').select()}};
 $('gd').onclick=()=>$('gui').close();
-Promise.all(['nhom.json','mau.json'].map(f=>fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()}))).then(([a,b])=>{nhom=a;mau=b;chon=chon.filter(k=>mau.some(m=>m.ma===k));ve();if(chon.length)thanh();
-  if(location.hash){const h=document.getElementById(location.hash.slice(1));h&&h.scrollIntoView()}}).catch(()=>{$('cho').textContent='Chưa tải được mẫu. Hãy tải lại trang.'});
+Promise.all(['nhom.json','mau.json'].map(f=>fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()}))).then(([a,b])=>{nhom=a;mau=b;chon=chon.filter(k=>mau.some(m=>m.ma===k));ve();if(chon.length)thanh();scrollTo(0,0)}).catch(()=>{$('cho').textContent='Chưa tải được mẫu. Hãy tải lại trang.'});
 }
 </script></body></html>
