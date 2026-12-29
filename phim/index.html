@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="phim.css?v=3">
+<link rel="stylesheet" href="phim.css?v=4">
 </head>
 <body>
 <a class="skip" href="#gui">Tới phần gửi ý tưởng</a>
@@ -95,10 +95,15 @@
 <section class="gui" id="gui">
   <div class="tieu">
     <h2>Phim của bạn kể chuyện gì?</h2>
-    <p>Bốn ô đầu là đủ để bắt đầu. Studio sẽ liên hệ lại theo số hoặc email bạn để lại.</p>
-    <p class="lh">Muốn nhắn thẳng: <a href="https://zalo.me/0995556855" target="_blank" rel="noopener">Zalo 0995 556 855</a> hoặc <a href="mailto:gradisy.vn@gmail.com">gradisy.vn@gmail.com</a></p>
+    <p id="gui-dan">Bạn kể ý tưởng qua tin nhắn, vài câu là đủ để bắt đầu.</p>
+    <p class="lh">Cách khác: <a href="https://zalo.me/0995556855" target="_blank" rel="noopener">Zalo 0995 556 855</a> hoặc <a href="mailto:gradisy.vn@gmail.com">gradisy.vn@gmail.com</a></p>
   </div>
-  <form id="don" novalidate>
+  <div class="xong" id="nhan-tin">
+    <h3>Nhắn cho G-Film</h3>
+    <p>Bạn cho studio biết ba điều: phim kể chuyện gì, dành cho ai xem, và cần trước ngày nào.</p>
+    <a class="nut" href="https://www.facebook.com/profile.php?id=61597904492365" target="_blank" rel="noopener">Nhắn tin qua Facebook</a>
+  </div>
+  <form id="don" novalidate hidden>
     <fieldset class="chon"><legend>Bạn cần làm</legend>
       <label><input type="radio" name="loai" id="loai-cn" value="ca_nhan" checked><span>Phim cá nhân</span></label>
       <label><input type="radio" name="loai" id="loai-qc" value="quang_cao"><span>Quảng cáo</span></label>
@@ -140,6 +145,6 @@
 <dialog id="rap" aria-labelledby="rap-ten"><video id="rap-phim" controls playsinline></video><div><b id="rap-ten"></b><a class="nut nho" id="rap-dat" href="#gui" data-loai="ca_nhan">Làm kiểu này</a><button type="button" id="dong">Đóng</button></div></dialog>
 
 <script src="../config.js?v=5"></script>
-<script src="phim.js?v=3"></script>
+<script src="phim.js?v=4"></script>
 </body>
 </html>

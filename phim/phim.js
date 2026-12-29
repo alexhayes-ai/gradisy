@@ -3,6 +3,7 @@
    Kho mã này công khai: không ghi tên công cụ, tên model hay chi phí làm phim vào đây. Chỉ dùng hình được phép dùng cho thương mại.
    Form ghi vào bảng yeu_cau_phim trên Supabase (tạo bằng yeu-cau-phim.sql). */
 {
+const NHAN_FORM = false;       // true: hiện form. Chỉ bật khi đã chạy yeu-cau-phim.sql; đang tắt thì khách thấy nút nhắn tin.
 const QC = [
   { f: "sua-xe", ten: "Như phim quay thật", ke: "Tiệm sửa xe. Hợp với dịch vụ cần khách tin tay nghề." },
   { f: "phin", ten: "Sản phẩm 3D", ke: "Quán cà phê. Hợp khi muốn món hàng trông thật đẹp." },
@@ -74,6 +75,10 @@ rap.addEventListener("click", e => { if (e.target === rap) rap.close(); });
 rap.addEventListener("close", () => man.pause());
 
 /* form */
+if (NHAN_FORM) {
+  $("nhan-tin").hidden = true; $("don").hidden = false;
+  $("gui-dan").textContent = "Bốn ô đầu là đủ để bắt đầu. Studio sẽ liên hệ lại theo số hoặc email bạn để lại.";
+}
 const don = $("don"), cfg = window.APP_CONFIG || {};
 const uuid = () => crypto.randomUUID ? crypto.randomUUID() : "10000000-1000-4000-8000-100000000000".replace(/[018]/g, c => (c ^ crypto.getRandomValues(new Uint8Array(1))[0] & 15 >> c / 4).toString(16));
 let ma = uuid();               // giữ nguyên khi gửi lại, để không tạo hai yêu cầu
