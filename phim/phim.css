@@ -165,3 +165,13 @@ dialog button{min-height:44px;padding:8px 20px;border-radius:3px;border:1px soli
 }
 @media(max-width:520px){.doi{grid-template-columns:1fr}.top{gap:12px}.dau .nut{width:100%}.dau .hang{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.chon-net{display:grid;gap:clamp(28px,3.4vw,52px);justify-items:start}
+.chon-net .tieu{width:100%;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end}
+.luoi-net{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 10px;width:100%}
+.luoi-net a{display:grid;gap:10px;text-decoration:none;font-weight:600}
+.luoi-net img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:3px}
+.luoi-net a:hover span{text-decoration:underline}
+.net-da-chon{display:grid;gap:10px;border-left:2px solid var(--cam);padding-left:16px}
+#net-chu{white-space:pre-line;color:var(--chu)}
+@media(max-width:860px){.chon-net .tieu{grid-template-columns:1fr}.luoi-net{grid-template-columns:1fr 1fr}}

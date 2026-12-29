@@ -74,6 +74,15 @@ $("dong").addEventListener("click", () => rap.close());
 rap.addEventListener("click", e => { if (e.target === rap) rap.close(); });
 rap.addEventListener("close", () => man.pause());
 
+/* nét vẽ khách đã chọn ở trang net-ve/ */
+let net = "";
+function docNet() {
+  try { net = localStorage.getItem("gfilm-net-ve-chu") || ""; } catch (e) {}
+  $("net-da-chon").hidden = !net; $("chua-net").hidden = !!net; $("net-chu").textContent = net;
+}
+docNet(); addEventListener("pageshow", docNet); addEventListener("focus", docNet);
+$("nut-fb").addEventListener("click", () => { if (net) navigator.clipboard?.writeText(net).catch(() => {}); });
+
 /* form */
 if (NHAN_FORM) {
   $("nhan-tin").hidden = true; $("don").hidden = false;
@@ -105,7 +114,7 @@ function docDon() {
   const q = new URLSearchParams(location.search);
   const nguon = ["utm_source", "utm_medium", "utm_campaign", "utm_content"].map(k => q.get(k)).filter(Boolean).join(" / ").slice(0, 200);
   return {
-    ma_yeu_cau: ma, loai: don.loai.value, y_tuong: o("y_tuong"), ho_ten: o("ho_ten"), lien_he: o("lien_he"), dong_y_lien_he: true,
+    ma_yeu_cau: ma, loai: don.loai.value, y_tuong: (o("y_tuong") + (net ? "\n\n" + net : "")).slice(0, 4000), ho_ten: o("ho_ten"), lien_he: o("lien_he"), dong_y_lien_he: true,
     san_pham: don.loai.value === "quang_cao" ? o("san_pham") : null, nguoi_xem: o("nguoi_xem"),
     thoi_luong_giay: Number($("thoi_luong_giay").value) || null, ty_le: o("ty_le"), han_giao: o("han_giao"),
     ngan_sach: o("ngan_sach"), link_tham_khao: o("link_tham_khao"), nguon: nguon || null

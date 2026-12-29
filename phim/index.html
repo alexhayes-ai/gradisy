@@ -13,14 +13,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="phim.css?v=4">
+<link rel="stylesheet" href="phim.css?v=5">
 </head>
 <body>
 <a class="skip" href="#gui">Tới phần gửi ý tưởng</a>
 
 <header class="top">
   <a class="ten" href="#dau"><img src="anh/logo-sang.svg" alt="G-Film" width="124" height="32"></a>
-  <nav aria-label="Mục chính"><a href="#quang-cao">Quảng cáo</a><a href="#tu-mot-cau">Cách làm</a><a href="#phim-mau">Phim ngắn</a><a href="#nhan-lam">Nhận làm</a><a href="#hoi-dap">Hỏi đáp</a></nav>
+  <nav aria-label="Mục chính"><a href="#quang-cao">Quảng cáo</a><a href="#tu-mot-cau">Cách làm</a><a href="#net-ve">Nét vẽ</a><a href="#phim-mau">Phim ngắn</a><a href="#nhan-lam">Nhận làm</a><a href="#hoi-dap">Hỏi đáp</a></nav>
   <a class="nut nho" href="#gui">Kể ý tưởng</a>
 </header>
 
@@ -59,6 +59,12 @@
       <li><button type="button">Nhận phim</button><p>Bạn xem bản nháp, góp ý, rồi nhận bản cuối.</p></li>
     </ol>
   </div>
+</section>
+
+<section class="khoi chon-net" id="net-ve">
+  <div class="tieu"><h2>Chọn nét vẽ bạn thích</h2><p>Gần 600 mẫu, từ anime, điện ảnh tới tranh dân gian. Chọn tối đa ba mẫu, studio bám theo đó để làm phim của bạn.</p></div>
+  <div class="luoi-net"><a href="net-ve/#anime"><img src="anh/net-ve/an-41.webp" alt="" width="560" height="700" loading="lazy"><span>Anime</span></a><a href="net-ve/#dien-anh"><img src="anh/net-ve/da-29.webp" alt="" width="560" height="700" loading="lazy"><span>Người thật, điện ảnh</span></a><a href="net-ve/#dan-gian-viet"><img src="anh/net-ve/dv-01.webp" alt="" width="560" height="700" loading="lazy"><span>Tranh dân gian</span></a><a href="net-ve/#3d"><img src="anh/net-ve/bd-01.webp" alt="" width="560" height="700" loading="lazy"><span>Hoạt hình 3D</span></a><a href="net-ve/#mau-nuoc"><img src="anh/net-ve/mn-03.webp" alt="" width="560" height="700" loading="lazy"><span>Màu nước</span></a><a href="net-ve/#khac-go-nhat"><img src="anh/net-ve/kn-10.webp" alt="" width="560" height="700" loading="lazy"><span>Khắc gỗ Nhật</span></a><a href="net-ve/#son-dau-ngoai-troi"><img src="anh/net-ve/sn-03.webp" alt="" width="560" height="700" loading="lazy"><span>Sơn dầu</span></a><a href="net-ve/#bong-den"><img src="anh/net-ve/cg-08.webp" alt="" width="560" height="700" loading="lazy"><span>Bóng đen, cắt giấy</span></a></div>
+  <a class="nut" href="net-ve/">Xem tất cả mẫu</a>
 </section>
 
 <section class="mau" id="phim-mau">
@@ -101,7 +107,9 @@
   <div class="xong" id="nhan-tin">
     <h3>Nhắn cho G-Film</h3>
     <p>Bạn cho studio biết ba điều: phim kể chuyện gì, dành cho ai xem, và cần trước ngày nào.</p>
-    <a class="nut" href="https://www.facebook.com/profile.php?id=61597904492365" target="_blank" rel="noopener">Nhắn tin qua Facebook</a>
+    <div class="net-da-chon" id="net-da-chon" hidden><p id="net-chu"></p><p>Bấm nút dưới đây là nội dung này được chép sẵn, bạn chỉ cần dán vào tin nhắn. <a href="net-ve/">Đổi mẫu</a></p></div>
+    <a class="nut" id="nut-fb" href="https://www.facebook.com/profile.php?id=61597904492365" target="_blank" rel="noopener">Nhắn tin qua Facebook</a>
+    <p id="chua-net">Chưa biết chọn kiểu hình nào? <a href="net-ve/">Xem mẫu nét vẽ</a></p>
   </div>
   <form id="don" novalidate hidden>
     <fieldset class="chon"><legend>Bạn cần làm</legend>
@@ -145,6 +153,6 @@
 <dialog id="rap" aria-labelledby="rap-ten"><video id="rap-phim" controls playsinline></video><div><b id="rap-ten"></b><a class="nut nho" id="rap-dat" href="#gui" data-loai="ca_nhan">Làm kiểu này</a><button type="button" id="dong">Đóng</button></div></dialog>
 
 <script src="../config.js?v=5"></script>
-<script src="phim.js?v=4"></script>
+<script src="phim.js?v=5"></script>
 </body>
 </html>
